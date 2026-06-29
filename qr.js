@@ -10,11 +10,19 @@ const chalk = require('chalk');
 const {WAConnection, MessageOptions, MessageType, Mimetype} = require('@adiwajshing/baileys');
 const {StringSession} = require('./whatsasena/');
 const fs = require('fs');
+const axios = require('axios');
 
 async function whatsAsena () {
     const conn = new WAConnection();
     const Session = new StringSession();  
-    conn.version = [3, 3234, 9]
+    try {
+        let { data } = await axios.get('https://web.whatsapp.com/check-update?version=1&platform=web');
+        conn.version = data.currentVersion.split('.').map(Number);
+        conn.browserDescription = ['WhatsAsenaCN', 'Desktop', '3.0'];
+    } catch {
+        conn.version = [2, 2413, 51];
+        conn.browserDescription = ['WhatsAsenaCN', 'Desktop', '3.0']
+    }
     conn.logger.level = 'warn';
     conn.regenerateQRIntervalMs = 50000;
 
