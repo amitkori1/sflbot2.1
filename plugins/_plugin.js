@@ -81,10 +81,8 @@ Asena.addCommand({pattern: 'install ?(.*)', fromMe: true, desc: Lang.INSTALL_DES
         if (response.body.includes('groupMetadata')) DEG.level = DEG.level + 29
         if (response.body.includes('similarity')) DEG.level = DEG.level + 18
         if (response.body.includes('format')) DEG.level = DEG.level + 26
-        var plugins = await Db.PluginDB.findAll()
-        var find = '';
-        await plugins.map((plugin) => { find += plugin.dataValues.name })
-        if (find.includes(plugin_name)) {
+        var plugins = await Db.PluginDB.findAll({ where: { name: plugin_name } })
+        if (plugins.length >= 1) {
             await message.client.sendMessage(message.jid, LANG.duplicate, MessageType.text)
             await new Promise(r => setTimeout(r, 400))
             fs.unlinkSync('/root/WhatsAsenaDuplicated/plugins/' + plugin_name + '.js')
