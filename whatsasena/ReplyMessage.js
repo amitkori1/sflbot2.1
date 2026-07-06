@@ -20,8 +20,8 @@ class ReplyMessage extends Base {
         this.id = data.stanzaId;
         this.jid = data.participant;
         if (data.quotedMessage && data.quotedMessage.imageMessage) {
-            this.message = data.quotedMessage.imageMessage.caption === null ? data.message.imageMessage.caption : '';
-            this.caption = data.quotedMessage.imageMessage.caption === null ? data.message.imageMessage.caption : '';
+            this.message = data.quotedMessage.imageMessage.caption === null ? (data.message && data.message.imageMessage ? data.message.imageMessage.caption : '') : data.quotedMessage.imageMessage.caption;
+            this.caption = data.quotedMessage.imageMessage.caption === null ? (data.message && data.message.imageMessage ? data.message.imageMessage.caption : '') : data.quotedMessage.imageMessage.caption;
             this.url = data.quotedMessage.imageMessage.url;
             this.mimetype = data.quotedMessage.imageMessage.mimetype;
             this.height = data.quotedMessage.imageMessage.height;
@@ -30,8 +30,8 @@ class ReplyMessage extends Base {
             this.image = true;
             this.video = false;
         } else if (data.quotedMessage && data.quotedMessage.videoMessage) {
-            this.message = data.quotedMessage.videoMessage.caption === null ? data.message.videoMessage.caption : '';
-            this.caption = data.quotedMessage.videoMessage.caption === null ? data.message.videoMessage.caption : '';
+            this.message = data.quotedMessage.videoMessage.caption === null ? (data.message && data.message.videoMessage ? data.message.videoMessage.caption : '') : data.quotedMessage.videoMessage.caption;
+            this.caption = data.quotedMessage.videoMessage.caption === null ? (data.message && data.message.videoMessage ? data.message.videoMessage.caption : '') : data.quotedMessage.videoMessage.caption;
             this.url = data.quotedMessage.videoMessage.url;
             this.mimetype = data.quotedMessage.videoMessage.mimetype;
             this.height = data.quotedMessage.videoMessage.height;
