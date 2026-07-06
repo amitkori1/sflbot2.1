@@ -58,7 +58,7 @@ module.exports = {
     NO_ONLINE: process.env.NO_ONLINE === undefined ? true : convertToBool(process.env.NO_ONLINE),
     SUDO: process.env.SUDO === undefined ? false : process.env.SUDO,
     DEBUG: DEBUG,
-    WITAI_API: "TEYMELA6DMC4XB5YM3SPTTQWUUIBKURG",
+    WITAI_API: process.env.WITAI_API === undefined ? false : process.env.WITAI_API,
     SUPPORT: "905524317852-1612300121",
     SUPPORT2: "905511384572-1617736751",
     SUPPORT3: "905511384572-1621015274",
