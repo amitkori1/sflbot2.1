@@ -3,12 +3,11 @@ Telegram: t.me/phaticusthiccy
 Instagram: www.instagram.com/kyrie.baran
 */
 
-/*
 const config = require('../../config');
 const { DataTypes } = require('sequelize');
 
 const AFKDB = config.DATABASE.define('AFK', {
-    type: {
+    message: {
         type: DataTypes.STRING,
         allowNull: false
     }
@@ -17,14 +16,14 @@ const AFKDB = config.DATABASE.define('AFK', {
 async function getStatus(status) {
     var Msg = await AFKDB.findAll({
         where: {
-            type: status
+            message: status
         }
     });
 
     if (Msg.length < 1) {
         return false;
     } else {
-        if (Msg[0].dataValues == 'afk') {
+        if (Msg[0].dataValues.message == 'afk') {
             return true;
         } else {
             return false;
@@ -35,14 +34,14 @@ async function getStatus(status) {
 async function setStatus(setAFK) {
     var Msg = await AFKDB.findAll({
         where: {
-            type: setAFK
+            message: setAFK
         }
     });
 
     if (Msg.length < 1) {
-        return await AFKDB.create({ type: setAFK });
+        return await AFKDB.create({ message: setAFK });
     } else {
-        return await Msg[0].update({ type: setAFK });
+        return await Msg[0].update({ message: setAFK });
     }
 }
 
@@ -52,10 +51,3 @@ module.exports = {
     getStatus: getStatus,
     setStatus: setStatus
 };
-*/
-
-/*
-Changed Status to Inactive
-Some technical issues caused pool connection bugs.
-It will be fixed in new versions.
-*/
