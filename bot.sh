@@ -152,12 +152,23 @@ _curl()
             return
             ;;
         --request | -!(-*)X)
-            # TODO: these are valid for http(s) only
-            COMPREPLY=($(
-                compgen -W \
-                    "GET HEAD POST PUT DELETE CONNECT OPTIONS TRACE PATCH" \
-                    -- "$cur"
-            ))
+            local is_http=1
+            local x
+            for x in "${words[@]}"; do
+                # Check case-insensitively for http:// and https://
+                local lower_x=${x,,}
+                if [[ $lower_x == ?*://* && $lower_x != http://* && $lower_x != https://* ]]; then
+                    is_http=0
+                    break
+                fi
+            done
+            if (( is_http )); then
+                COMPREPLY=($(
+                    compgen -W \
+                        "GET HEAD POST PUT DELETE CONNECT OPTIONS TRACE PATCH" \
+                        -- "$cur"
+                ))
+            fi
             return
             ;;
         --stderr)
