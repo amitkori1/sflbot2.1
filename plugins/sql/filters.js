@@ -29,7 +29,7 @@ const FiltersDB = config.DATABASE.define('filter', {
 
 async function getFilter(jid = null, filter = null) {
     var Wher = {chat: jid};
-    if (filter !== null) Wher.push({pattern: filter});
+    if (filter !== null) Wher.pattern = filter;
     var Msg = await FiltersDB.findAll({
         where: Wher
     });
