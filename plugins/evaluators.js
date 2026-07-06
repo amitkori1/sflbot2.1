@@ -9,6 +9,7 @@ WhatsAsena - Yusuf Usta
 const Asena = require('../events');
 const {MessageType} = require('@adiwajshing/baileys');
 const exec = require('child_process').exec;
+const { execFile } = require('child_process');
 const os = require("os");
 const fs = require('fs');
 const Config = require('../config')
@@ -36,7 +37,7 @@ if (Config.LANG == 'ID') dd = 'Mencetak bagian dalam file di server', errmsg = '
 if (Config.LANG == 'RU') dd = 'Печатает внутреннюю часть файла на сервере', errmsg = '*Файл, который вы ищете, недоступен на сервере!*'
 
 Asena.addCommand({pattern: 'print ?(.*)', fromMe: true, desc: dd}, (async (message, match) => {    
-    exec('cat ' + match[1], async (err, stdout, stderr) => {
+    execFile('cat', [match[1]], async (err, stdout, stderr) => {
         if (err) {
             return await message.client.sendMessage(message.jid,errmsg, MessageType.text)
         }
