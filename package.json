@@ -4,7 +4,8 @@
   "description": "WhatsAsena project - a Whatsapp userbot helping to improve your Whatsapp experience.",
   "main": "./WhatsAsenaDuplicated/bot.js",
   "scripts": {
-    "start": "supervisor -s bot.js"
+    "start": "supervisor -s bot.js",
+    "test": "jest"
   },
   "repository": {
     "type": "git",
@@ -34,5 +35,9 @@
   "dependencies": {
     "@adiwajshing/baileys": "^3.5.3",
     "whatsasena-npm": "^1.3.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "sqlite3": "^6.0.1"
   }
 }
