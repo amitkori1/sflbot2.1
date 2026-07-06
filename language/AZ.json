@@ -97,7 +97,7 @@
             "SUCC_AF": "*Bərpa etmək üçün* ```default``` *mətn istifadə edin.*",
             "DEGİS_NONE": "```Zəhmət olmasa istənilən modul adını daxil edin!``` \n\n*.degis afk*\n*.degis alive* << *Dəyişənlər* >> \n_{pp}: Bir dəfə istifadə etmək kifayətdir. Profil şəklinizi mesaja əlavə edir._ \n_{asenalogo}: Cizgi WhatsAsena loqotipi əlavə edir._\n_{info}: Statusunuzu göstərir._ \n_{version}: Botun versiyasını göstərir._ \n_{plugin}: Plugin kanalını göstərir._\n*.degis ban*\n*.degis add*\n*.degis mute*\n*.degis unmute*\n*.degis promote*\n*.degis demote*\n*.degis welcome* \n*.degis goodbye* \n*.degis kickme*\n*.degis block*\n*.degis unblock*",
             "WR": "*Zəhmət olmasa tətbiq olunan modullardan istifadə edin!*",
-            "DEGİS_DESC": "Modulların mətnini alive, afk kimi dəyişdirin."        
+            "DEGİS_DESC": "Modulların mətnini alive, afk kimi dəyişdirin."
         },
         "filters": {
             "FILTER_DESC": "Filter əlavə edər. Yazdığın filter'i biri yazsa, yazdığınız cavabı göndərər. Əgər sadəcə filter yazsanız, yazılan filter'ləri göstərər.",
@@ -124,7 +124,6 @@
             "GOODBYE_DELETED": "*✅ Sağollaşma mesajı müvəffəqiyyətlə silindi!*",
             "GOODBYE_SETTED": "*✅ Sağollaşma mesajı müvəffəqiyyətlə düzəldildi!*"
         },
-        
         "profile": {
             "KICKME_DESC": "Yazdığınız grupdan sizi çıxardar.",
             "KICKME": "```Görüşənədək! Mən gedirəm 🤠```",
@@ -287,7 +286,16 @@
             "XMEDİA_DESC": "25-dən çox medya vasitəsi olan plagindir.",
             "T_FALSE": "```❌ Yanlış Blend Effekti Daxil Edildi!```\n```🔎 Mövcud əmrlər:```\n\n*$dodge* - Videoya çəhrayı rəngli bir filtr tətbiq edir.\n*$multiply* - Videoya yaşıl rəngli bir filtr tətbiq edir.\n*$grainmerge* - Videonun kontrastını artırır.\n*$and* - Videonun sürətinə görə qara ildırım effekti tətbiq edir.\n*$or* - Videonun sürətinə görə ağ ildırım effekti tətbiq edir.\n*$burn* - Videoya yaşıl kontrast tətbiq edir.\n*$difference* - Videoya yaşıl relyef tətbiq edərək fərqləri göstərir.\n*$grainextract* - Videoya boz relyef tətbiq edərək fərqləri göstərir.\n*$divide* - Videoya çəhrayı bir rahatlama tətbiq edərək fərqləri nümayiş etdirir.\n*$xor* - Həm yaşıl relyef, həm də ildırım effekti videoya tətbiq olunur.\n*$hardmix* - Videonun rənglərini sarı və qırmızı bir tonda qarışdırır.\n*$negation* - Videonun dinamikasını çəhrayı rəngə çevirir.",
             "T_NOT": "```💭 Hər hansı bir Blend effekti daxil etməlisiniz!\n```🔎 Mövcud əmrlər:```\n\n*$dodge* - Videoya çəhrayı rəngli bir filtr tətbiq edir.\n*$multiply* - Videoya yaşıl rəngli bir filtr tətbiq edir.\n*$grainmerge* - Videonun kontrastını artırır.\n*$and* - Videonun sürətinə görə qara ildırım effekti tətbiq edir.\n*$or* - Videonun sürətinə görə ağ ildırım effekti tətbiq edir.\n*$burn* - Videoya yaşıl kontrast tətbiq edir.\n*$difference* - Videoya yaşıl relyef tətbiq edərək fərqləri göstərir.\n*$grainextract* - Videoya boz relyef tətbiq edərək fərqləri göstərir.\n*$divide* - Videoya çəhrayı bir rahatlama tətbiq edərək fərqləri nümayiş etdirir.\n*$xor* - Həm yaşıl relyef, həm də ildırım effekti videoya tətbiq olunur.\n*$hardmix* - Videonun rənglərini sarı və qırmızı bir tonda qarışdırır.\n*$negation* - Videonun dinamikasını çəhrayı rəngə çevirir.",
-            "T_DESC": "Seçilmiş TBlend effektini videolara tətbiq edir." 
+            "T_DESC": "Seçilmiş TBlend effektini videolara tətbiq edir.",
+            "XMEDIA_USAGE": "💻Usage: *.mp4enhance*\nℹ️Desc: 🇹🇷 Videnun kalitesini artırır.\n\n💻Usage: *.interp*\nℹ️Desc: 🇹🇷 Videonun FPS değerini arttırır.\n\n💻Usage: *.mp4slowmo*\nℹ️Desc: 🇹🇷 Ağır çekim olmayan videolara true-slowmo uygular.\n\n💻Usage: *.x4mp4*\nℹ️Desc: 🇹🇷 Video Kalitesini 4 kat düşürür.\n\n💻Usage: *.x2mp4*\nℹ️Desc: 🇹🇷 Video Kalitesini 2 kat düşürür.\n\n💻Usage: *.gif*\nℹ️Desc: 🇹🇷 Videoyu gif’e çevirir.\n\n💻Usage: *.agif*\nℹ️Desc: 🇹🇷 Videoyu sesli gif’e çevirir.\n\n💻Usage: *.mp4blur*\nℹ️Desc: 🇹🇷 Video arka planını bulanıklaştırır.\n\n💻Usage: *.mp4stab*\nℹ️Desc: 🇹🇷 Videonun titreşimini azaltır.\n\n💻Usage: *.mp4rainbow*\nℹ️Desc: 🇹🇷 Videoya gökkuşağı efekti uygular.\n\n💻Usage: *.mp4color*\nℹ️Desc: 🇹🇷 Videonun renklerini daha canlı ve çekici yapar.\n\n💻Usage: *.mp4art*\nℹ️Desc: 🇹🇷 Videoya çizim efekti uygular.\n\n💻Usage: *.mp4negative*\nℹ️Desc: 🇹🇷 Videoya negatif renk filtresi uygular.\n\n💻Usage: *.mp4vintage*\nℹ️Desc: 🇹🇷 Videoya nostaji efekti uygular.\n\n💻Usage: *.mp4bw*\nℹ️Desc: 🇹🇷 Videoya monochrome efekti uygular.\n\n💻Usage: *.mp4reverse*\nℹ️Desc: 🇹🇷 Videoyu tersten oynatır.\n\n💻Usage: *.mp4edge*\nℹ️Desc: 🇹🇷 Videoya edge efekti uygular.\n\n💻Usage: *.mp4image*\nℹ️Desc: 🇹🇷 Fotoğrafı 5 saniyelik videoya çevirir.\n\n💻Usage: *.spectrum*\nℹ️Desc: 🇹🇷 Sesin spektrum görüntüsünü video yapar.\n\n💻Usage: *.waves*\nℹ️Desc: 🇹🇷 Sesin dalga aralığını videoya çevirir.\n\n💻Usage: *.frequency*\nℹ️Desc: 🇹🇷 Sesin frekans aralığını videoya çevirir.\n\n💻Usage: *.avec*\nℹ️Desc: 🇹🇷 Sesin farklı bir histogramını videoya çevirir.\n\n💻Usage: *.volumeaudio*\nℹ️Desc: 🇹🇷 Sesin Desibel Değerini Videoya Dönüştürür.\n\n💻Usage: *.cqtaudio*\nℹ️Desc: 🇹🇷 Ses CQT değerini videoya çevirir.\n\n💻Usage: *.mp3eq*\nℹ️Desc: 🇹🇷 Sesi kristal berraklık düzeyinde ayarlar.\n\n💻Usage: *.mp3crusher*\nℹ️Desc: 🇹🇷 Sesi bozar ve gülünç hale getirir.\n\n💻Usage: *.mp3reverse*\nℹ️Desc: 🇹🇷 Sesi Tersen Oynatır.\n\n💻Usage: *.mp3bass* \nℹ️Desc: 🇹🇷 Müziğin bass düzeyini, sesi bozmadan arttırır.\n\n💻Usage: *.mp3pitch*\nℹ️Desc: 🇹🇷 Sesi inceltir ve hızlandırır.\n\n💻Usage *.mp3low*\nℹ️Desc: 🇹🇷 Sesi kalınlaştırır ve yavaşlatır.\n\n💻Usage: *.x2mp3*\nℹ️Desc: 🇹🇷 Sesi 2 kat hızlandırır.\n\n💻Usage: *.mp3volume*\nℹ️Desc: 🇹🇷 Ses seviyesini fazalca arttırır.\n\n💻Usage: *.bwimage*\nℹ️Desc: 🇹🇷 Fotoğrafa monochrome efekti uygular.\n\n💻Usage: *.vintageimage*\nℹ️Desc: 🇹🇷 Fotoğrafa vintage efekti uygular.\n\n💻Usage: *.edgeimage*\nℹ️Desc: 🇹🇷 Fotoğrafa edge efekti uygular.\n\n💻Usage: *.enhanceimage*\nℹ️Desc: 🇹🇷 Fotoğrafı daha net hale getirir.\n\n💻Usage: *.blurimage*\nℹ️Desc: 🇹🇷 Fotoğrafın arka planını bulanıklaştırır.\n\n💻Usage: *.grenimage*\nℹ️Desc: 🇹🇷 Fotoğrafa gren efekti uygular.\n\n💻Usage: *.negativeimage*\nℹ️Desc: 🇹🇷 Fotoğrafa negatif renk filtresi uygular.\n\n💻Usage: *.rainbowimage*\nℹ️Desc: 🇹🇷 Fotoğrafa gökkuşağı efekti uygular.\n\n💻Usage: *.colorimage*\nℹ️Desc: 🇹🇷 Fotoğrafın renklerini daha canlı ve çekici yapar.\n\n💻Usage: *.artimage*\nℹ️Desc: 🇹🇷 Fotoğrafa çizim efekti uygular.",
+            "VAL_WAIT_1": "_Bu işlem biraz uzun sürebilir._\n_Öngörülen Süre:_ *",
+            "VAL_WAIT_2": " Dakika*\n_Başarı Oranı:_ *",
+            "VAL_WAIT_3": "%*",
+            "P_TEN": "*%10 Tamamlandı!*",
+            "P_THIR": "*%30 Tamamlandı!*",
+            "P_FIF": "*%50 Tamamlandı!*",
+            "P_SEV": "*%70 Tamamlandı!*",
+            "P_NIN": "*Video Hazırlanıyor..*"
         },
         "mute": {
             "BİRMUTE": "*Grup 1 dakika süreyle susturuldu!*",
@@ -425,7 +433,7 @@
         },
         "voicy": {
             "NEED_REPLY": "```Zəhmət olmasa bir istifadəçinin mesajına cavab verin!```",
-            "ONLY_AUDIO":"```Yalnız səs sənədləri dəstəklənir.```",
+            "ONLY_AUDIO": "```Yalnız səs sənədləri dəstəklənir.```",
             "USAGE": "Səsdəki cümlələri mətnə ​​çevirir.",
             "TEXT": "*Hey! Bunları səsdən eşitdim:*\n\n"
         },
