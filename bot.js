@@ -256,7 +256,7 @@ ${chalk.blue.italic('ℹ️ Connecting to WhatsApp... Please Wait.')}`);
         asynchronous_ch()
         // ==================== External Plugins ====================
         var plugins = await plugindb.PluginDB.findAll();
-        plugins.map(async (plugin) => {
+        await Promise.all(plugins.map(async (plugin) => {
           try {
               if (!fs.existsSync('./plugins/' + plugin.dataValues.name + '.js')) {
                   console.log(plugin.dataValues.name);
@@ -269,7 +269,7 @@ ${chalk.blue.italic('ℹ️ Connecting to WhatsApp... Please Wait.')}`);
           } catch {
               console.log('Some Plugins Are Corrupted: ' + plugin.dataValues.name)
           }
-        });
+        }));
         // ==================== End External Plugins ====================
 
         console.log(
