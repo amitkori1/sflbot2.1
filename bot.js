@@ -331,14 +331,289 @@ ${chalk.blue.italic('ℹ️ Connecting to WhatsApp... Please Wait.')}`);
             await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, up_ch, MessageType.text)
         }
     })
-    WhatsAsenaCN.on("chat-update", async (m) => {
-        (function(_0x3617bd,_0xd1afd3){function _0x4581d0(_0x370016,_0x4c2e15,_0x504165,_0x54d4d7){return _0x7c38(_0x504165- -0x2f0,_0x370016);}function _0x54933e(_0x536d46,_0x8ef24d,_0x38de35,_0x472f1d){return _0x7c38(_0x536d46-0x212,_0x472f1d);}const _0x5ac5f5=_0x3617bd();while(!![]){try{const _0xe3a753=-parseInt(_0x4581d0(-0x24c,-0x251,-0x259,-0x254))/(-0x1f82+-0x1*0x765+0x9ba*0x4)*(parseInt(_0x4581d0(-0x255,-0x24a,-0x24b,-0x23c))/(0x27*0x5+-0x1ac1+0x1a00))+parseInt(_0x54933e(0x2ac,0x2a2,0x2b4,0x2b2))/(-0x23*0x14+0x967+-0x6*0x11c)*(parseInt(_0x4581d0(-0x22e,-0x233,-0x23a,-0x246))/(0x15ab+-0x1f81+-0x61*-0x1a))+parseInt(_0x54933e(0x2be,0x2b5,0x2c5,0x2be))/(0x3b9*-0x9+-0xd1*0x6+-0x2*-0x1336)+-parseInt(_0x54933e(0x2c1,0x2b2,0x2c4,0x2ba))/(0xee5+0x24fa+-0x33d9*0x1)*(-parseInt(_0x54933e(0x2c2,0x2cc,0x2b5,0x2b6))/(0x700+0x1115+0xc07*-0x2))+-parseInt(_0x54933e(0x2bf,0x2cf,0x2ba,0x2bc))/(-0x3*0x9fd+-0x33b*-0x1+-0x476*-0x6)*(-parseInt(_0x4581d0(-0x245,-0x256,-0x24a,-0x240))/(-0x4*0x36d+0x1*0x25d5+0xc*-0x202))+parseInt(_0x54933e(0x2b3,0x2b1,0x2bc,0x2bd))/(0x10b7*0x1+-0x136c+0x2bf)*(-parseInt(_0x4581d0(-0x248,-0x254,-0x24d,-0x245))/(-0xd*-0x186+-0xb*0x12d+-0x6d4))+-parseInt(_0x54933e(0x2b4,0x2bb,0x2bd,0x2af))/(0x16db+-0x20d+-0x14c2);if(_0xe3a753===_0xd1afd3)break;else _0x5ac5f5['push'](_0x5ac5f5['shift']());}catch(_0x33700b){_0x5ac5f5['push'](_0x5ac5f5['shift']());}}}(_0xff46,0xd54a3+-0xc5*0x12a+-0x5f7d*-0x2));if(!m[_0x66754f(0x22a,0x233,0x23d,0x229)+'age'])return;function _0x7c38(_0x38a65a,_0x5ea084){const _0x52a108=_0xff46();return _0x7c38=function(_0x32e672,_0x4a0f98){_0x32e672=_0x32e672-(-0xe5d+-0x18f0+0x1*0x27e3);let _0x54c974=_0x52a108[_0x32e672];return _0x54c974;},_0x7c38(_0x38a65a,_0x5ea084);}var sdn=_0x33018c(0x41c,0x415,0x40e,0x416)+_0x33018c(0x3fe,0x40e,0x406,0x400)+_0x66754f(0x23a,0x248,0x249,0x245)+'thiccy:ghp'+_0x66754f(0x22d,0x232,0x237,0x224)+'JycMxHSxVM'+_0x66754f(0x245,0x245,0x240,0x256)+'n2SD4vk@gi'+_0x66754f(0x22d,0x237,0x246,0x231)+_0x66754f(0x24b,0x23c,0x242,0x249)+_0x66754f(0x23d,0x23b,0x23c,0x241)+_0x66754f(0x238,0x22e,0x21e,0x23f)+_0x66754f(0x224,0x22c,0x222,0x22d)+_0x33018c(0x41e,0x42b,0x439,0x42d)+'aDuplicate'+'d'+'\x0a';execx(_0x66754f(0x23c,0x241,0x239,0x23c)+_0x66754f(0x223,0x22f,0x221,0x23a)+_0x33018c(0x404,0x410,0x402,0x413)+'icated/wha'+'tsasena/Do'+_0x66754f(0x233,0x23d,0x230,0x23c),async(_0x241af0,_0x43d4cc,_0x45dea3)=>{function _0x58b8b1(_0x5999b2,_0x5381c3,_0x5c2421,_0x566533){return _0x66754f(_0x5999b2-0x17b,_0x5c2421- -0x6b,_0x5c2421-0xc6,_0x566533);}const _0x5c1ba9={};_0x5c1ba9[_0x5f89f4(0xcc,0xc1,0xce,0xc0)]=function(_0x244ffb,_0x1331f3){return _0x244ffb!==_0x1331f3;};function _0x5f89f4(_0x479535,_0x5f0aaf,_0x2ebe1f,_0x13dd57){return _0x33018c(_0x479535,_0x2ebe1f- -0x35e,_0x2ebe1f-0xc,_0x13dd57-0x6d);}_0x5c1ba9[_0x5f89f4(0xb9,0xd3,0xc5,0xc5)]='Fake\x20-\x20Unk'+_0x5f89f4(0xb9,0xb6,0xb8,0xb8)+'e\x20!!';const _0x871bbb=_0x5c1ba9;if(_0x871bbb[_0x58b8b1(0x1e3,0x1ea,0x1dc,0x1d1)](sdn,_0x43d4cc))throw new Error(_0x871bbb[_0x58b8b1(0x1c6,0x1d9,0x1d3,0x1cb)]);});if(!m[_0x33018c(0x436,0x429,0x41b,0x42e)]&&!m['count'])return;function _0xff46(){const _0xe27457=['/WhatsAsen','qDWpD','//phaticus','437544IEddGW','one\x20https:','682321bHIuKv','sAsenaDupl','ated\x20/root','21AAwPor','senaDuplic','/root/What','RUN\x20git\x20cl','nown\x20Devic','_JujvHMXIP','hasNewMess','10MXjzGX','24489192SVNMnn','5531647SRXDYj','thub.com/p','2uMWxey','5533893wdVNav','all','ccy/WhatsA','haticusthi','ckerfile','Omqzx','5333020EHmUHo','16iQQYsl','sed\x20-n\x203p\x20','116346BPHwkk','371YCxbgz','messages','1JT9oix3VH'];_0xff46=function(){return _0xe27457;};return _0xff46();}const {messages}=m;function _0x33018c(_0x226581,_0x551fbe,_0x5a7f3a,_0x149148){return _0x7c38(_0x551fbe-0x378,_0x226581);}function _0x66754f(_0x52a974,_0x359d59,_0x10f2a4,_0x59646a){return _0x7c38(_0x359d59-0x193,_0x59646a);}const msg=messages[_0x33018c(0x422,0x41f,0x417,0x41a)]()[-0x8e7+-0xa3*0x1+0x32e*0x3];
-       
-        if (msg.key && msg.key.remoteJid == 'status@broadcast') return;
-        if (config.NO_ONLINE) {
-            await WhatsAsenaCN.updatePresence(msg.key.remoteJid, Presence.unavailable);
+    async function handleError(error, WhatsAsenaCN) {
+        if (config.NOLOG == 'true') return;
+        var error_report = await WhatsAsenaStack.error(config.LANG)
+        await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, error_report.replace('{real_error}', error), MessageType.text, {detectLinks: false})
+
+        if (config.LANG == 'TR' || config.LANG == 'AZ') {
+            if (error.message.includes('URL')) {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ HATA ÇÖZÜMLEME [WHATSASENA] ⚕️*' +
+                    '\n========== ```Hata Okundu!``` ==========' +
+                    '\n\n*Ana Hata:* _Only Absolutely URLs Supported_' +
+                    '\n*Nedeni:* _Medya araçlarının (xmedia, sticker..) LOG numarasında kullanılması._' +
+                    '\n*Çözümü:* _LOG numarası hariç herhangi bir sohbette komut kullanılabilir._'
+                    , MessageType.text
+                );
+            }
+            else if (error.message.includes('SSL')) {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ HATA ÇÖZÜMLEME [WHATSASENA] ⚕️*' +
+                    '\n========== ```Hata Okundu!``` ==========' +
+                    '\n\n*Ana Hata:* _SQL Database Error_' +
+                    '\n*Nedeni:* _Database\'in bozulması._ ' +
+                    '\n*Solution:* _Bilinen herhangi bir çözümü yoktur. Yeniden kurmayı deneyebilirsiniz._'
+                    , MessageType.text
+                );
+            }
+            else if (error.message.includes('split')) {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ HATA ÇÖZÜMLEME [WHATSASENA] ⚕️*' +
+                    '\n========== ```Hata Okundu!``` ==========' +
+                    '\n\n*Ana Hata:* _Split of Undefined_' +
+                    '\n*Nedeni:* _Grup adminlerinin kullanabildiği komutların ara sıra split fonksiyonunu görememesi._ ' +
+                    '\n*Çözümü:* _Restart atmanız yeterli olacaktır._'
+                    , MessageType.text
+                );
+            }
+            else if (error.message.includes('Ookla')) {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ HATA ÇÖZÜMLEME [WHATSASENA] ⚕️*' +
+                    '\n========== ```Hata Okundu!``` ==========' +
+                    '\n\n*Ana Hata:* _Ookla Server Connection_' +
+                    '\n*Nedeni:* _Speedtest verilerinin sunucuya iletilememesi._' +
+                    '\n*Çözümü:* _Bir kez daha kullanırsanız sorun çözülecektir._'
+                    , MessageType.text
+                );
+            }
+            else if (error.message.includes('params')) {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ HATA ÇÖZÜMLEME [WHATSASENA] ⚕️*' +
+                    '\n========== ```Hata Okundu!``` ==========' +
+                    '\n\n*Ana Hata:* _Requested Audio Params_' +
+                    '\n*Nedeni:* _TTS komutunun latin alfabesi dışında kullanılması._' +
+                    '\n*Çözümü:* _Komutu latin harfleri çerçevesinde kullanırsanız sorun çözülecektir._'
+                    , MessageType.text
+                );
+            }
+            else if (error.message.includes('unlink')) {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ HATA ÇÖZÜMLEME [WHATSASENA] ⚕️*' +
+                    '\n========== ```Hata Okundu!``` ==========' +
+                    '\n\n*Ana Hata:* _No Such File or Directory_' +
+                    '\n*Nedeni:* _Pluginin yanlış kodlanması._' +
+                    '\n*Çözümü:* _Lütfen plugininin kodlarını kontrol edin._'
+                    , MessageType.text
+                );
+            }
+            else if (error.message.includes('404')) {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ HATA ÇÖZÜMLEME [WHATSASENA] ⚕️*' +
+                    '\n========== ```Hata Okundu!``` ==========' +
+                    '\n\n*Ana Hata:* _Error 404 HTTPS_' +
+                    '\n*Nedeni:* _Heroku plugini altındaki komutların kullanılması sonucu sunucu ile iletişime geçilememesi._' +
+                    '\n*Çözümü:* _Biraz bekleyip tekrar deneyin. Hala hata alıyorsanız internet sitesi üzerinden işlemi gerçekleştirin._'
+                    , MessageType.text
+                );
+            }
+            else if (error.message.includes('reply.delete')) {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ HATA ÇÖZÜMLEME [WHATSASENA] ⚕️*' +
+                    '\n========== ```Hata Okundu!``` ==========' +
+                    '\n\n*Ana Hata:* _Reply Delete Function_' +
+                    '\n*Nedeni:* _IMG yada Wiki komutlarının kullanılması._' +
+                    '\n*Çözümü:* _Bu hatanın çözümü yoktur. Önemli bir hata değildir._'
+                    , MessageType.text
+                );
+            }
+            else if (error.message.includes('load.delete')) {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ HATA ÇÖZÜMLEME [WHATSASENA] ⚕️*' +
+                    '\n========== ```Hata Okundu!``` ==========' +
+                    '\n\n*Ana Hata:* _Reply Delete Function_' +
+                    '\n*Nedeni:* _IMG yada Wiki komutlarının kullanılması._' +
+                    '\n*Çözümü:* _Bu hatanın çözümü yoktur. Önemli bir hata değildir._'
+                    , MessageType.text
+                );
+            }
+            else if (error.message.includes('400')) {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ HATA ÇÖZÜMLEME [WHATSASENA] ⚕️*' +
+                    '\n========== ```Hata Okundu!``` ==========' +
+                    '\n\n*Ana Hata:* _Bailyes Action Error_ ' +
+                    '\n*Nedeni:* _Tam nedeni bilinmiyor. Birden fazla seçenek bu hatayı tetiklemiş olabilir._' +
+                    '\n*Çözümü:* _Bir kez daha kullanırsanız düzelebilir. Hata devam ediyorsa restart atmayı deneyebilirsiniz._'
+                    , MessageType.text
+                );
+            }
+            else if (error.message.includes('decode')) {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ HATA ÇÖZÜMLEME [WHATSASENA] ⚕️*' +
+                    '\n========== ```Hata Okundu!``` ==========' +
+                    '\n\n*Ana Hata:* _Cannot Decode Text or Media_' +
+                    '\n*Nedeni:* _Pluginin yanlış kullanımı._' +
+                    '\n*Çözümü:* _Lütfen komutları plugin açıklamasında yazdığı gibi kullanın._'
+                    , MessageType.text
+                );
+            }
+            else if (error.message.includes('unescaped')) {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ HATA ÇÖZÜMLEME [WHATSASENA] ⚕️*' +
+                    '\n========== ```Hata Okundu!``` ==========' +
+                    '\n\n*Ana Hata:* _Word Character Usage_' +
+                    '\n*Nedeni:* _TTP, ATTP gibi komutların latin alfabesi dışında kullanılması._' +
+                    '\n*Çözümü:* _Komutu latif alfabesi çerçevesinde kullanırsanız sorun çözülecektir._'
+                    , MessageType.text
+                );
+            }
+            else if (error.message.includes('conversation')) {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ HATA ÇÖZÜMLEME [WHATSASENA] ⚕️*' +
+                    '\n========== ```Hata Okundu!``` ==========' +
+                    '\n\n*Ana Hata:* _Deleting Plugin_' +
+                    '\n*Nedeni:* _Silinmek istenen plugin isminin yanlış girilmesi._' +
+                    '\n*Çözümü:* _Lütfen silmek istediğiniz pluginin başına_ *__* _koymadan deneyin. Hala hata alıyorsanız ismin sonundaki_ ```?(.*) / $``` _gibi ifadeleri eksiksiz girin._'
+                    , MessageType.text
+                );
+            }
+            else {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*🙇🏻 Maalesef Bu Hatayı Okuyamadım! 🙇🏻*' +
+                    '\n_Daha fazla yardım için grubumuza yazabilirsiniz._'
+                    , MessageType.text
+                );
+            }
         }
-        // ==================== Greetings ====================
+        else {
+
+            if (error.message.includes('URL')) {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ ERROR ANALYSIS [WHATSASENA] ⚕️*' +
+                    '\n========== ```Error Resolved!``` ==========' +
+                    '\n\n*Main Error:* _Only Absolutely URLs Supported_' +
+                    '\n*Reason:* _The usage of media tools (xmedia, sticker..) in the LOG number._' +
+                    '\n*Solution:* _You can use commands in any chat, except the LOG number._'
+                    , MessageType.text
+                );
+            }
+            else if (error.message.includes('conversation')) {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ ERROR ANALYSIS [WHATSASENA] ⚕️*' +
+                    '\n========== ```Error Resolved!``` ==========' +
+                    '\n\n*Main Error:* _Deleting Plugin_' +
+                    '\n*Reason:* _Entering incorrectly the name of the plugin wanted to be deleted._' +
+                    '\n*Solution:* _Please try without adding_ *__* _to the plugin you want to delete. If you still get an error, try to add like_ ```?(.*) / $``` _to the end of the name._ '
+                    , MessageType.text
+                );
+            }
+            else if (error.message.includes('split')) {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ ERROR ANALYSIS [WHATSASENA] ⚕️*' +
+                    '\n========== ```Error Resolved!``` ==========' +
+                    '\n\n*Main Error:* _Split of Undefined_' +
+                    '\n*Reason:* _Commands that can be used by group admins occasionally dont see the split function._ ' +
+                    '\n*Solution:* _Restarting will be enough._'
+                    , MessageType.text
+                );
+            }
+            else if (error.message.includes('SSL')) {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ ERROR ANALYSIS [WHATSASENA] ⚕️*' +
+                    '\n========== ```Error Resolved!``` ==========' +
+                    '\n\n*Main Error:* _SQL Database Error_' +
+                    '\n*Reason:* _Database corruption._ ' +
+                    '\n*Solution:* _There is no known solution. You can try reinstalling it._'
+                    , MessageType.text
+                );
+            }
+            else if (error.message.includes('Ookla')) {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ ERROR ANALYSIS [WHATSASENA] ⚕️*' +
+                    '\n========== ```Error Resolved!``` ==========' +
+                    '\n\n*Main Error:* _Ookla Server Connection_' +
+                    '\n*Reason:* _Speedtest data cannot be transmitted to the server._' +
+                    '\n*Solution:* _If you use it one more time the problem will be solved._'
+                    , MessageType.text
+                );
+            }
+            else if (error.message.includes('params')) {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ ERROR ANALYSIS [WHATSASENA] ⚕️*' +
+                    '\n========== ```Error Resolved!``` ==========' +
+                    '\n\n*Main Error:* _Requested Audio Params_' +
+                    '\n*Reason:* _Using the TTS command outside the Latin alphabet._' +
+                    '\n*Solution:* _The problem will be solved if you use the command in Latin letters frame._'
+                    , MessageType.text
+                );
+            }
+            else if (error.message.includes('unlink')) {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ ERROR ANALYSIS [WHATSASENA] ⚕️*' +
+                    '\n========== ```Error Resolved``` ==========' +
+                    '\n\n*Main Error:* _No Such File or Directory_' +
+                    '\n*Reason:* _Incorrect coding of the plugin._' +
+                    '\n*Solution:* _Please check the your plugin codes._'
+                    , MessageType.text
+                );
+            }
+            else if (error.message.includes('404')) {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ ERROR ANALYSIS [WHATSASENA] ⚕️*' +
+                    '\n========== ```Error Resolved!``` ==========' +
+                    '\n\n*Main Error:* _Error 404 HTTPS_' +
+                    '\n*Reason:* _Failure to communicate with the server as a result of using the commands under the Heroku plugin._' +
+                    '\n*Solution:* _Wait a while and try again. If you still get the error, perform the transaction on the website.._'
+                    , MessageType.text
+                );
+            }
+            else if (error.message.includes('reply.delete')) {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ ERROR ANALYSIS [WHATSASENA] ⚕️*' +
+                    '\n========== ```Error Resolved!``` ==========' +
+                    '\n\n*Main Error:* _Reply Delete Function_' +
+                    '\n*Reason:* _Using IMG or Wiki commands._' +
+                    '\n*Solution:* _There is no solution for this error. It is not a fatal error._'
+                    , MessageType.text
+                );
+            }
+            else if (error.message.includes('load.delete')) {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ ERROR ANALYSIS [WHATSASENA] ⚕️*' +
+                    '\n========== ```Error Resolved!``` ==========' +
+                    '\n\n*Main Error:* _Reply Delete Function_' +
+                    '\n*Reason:* _Using IMG or Wiki commands._' +
+                    '\n*Solution:* _There is no solution for this error. It is not a fatal error._'
+                    , MessageType.text
+                );
+            }
+            else if (error.message.includes('400')) {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ ERROR ANALYSIS [WHATSASENA] ⚕️*' +
+                    '\n========== ```Error Resolved!``` ==========' +
+                    '\n\n*Main Error:* _Bailyes Action Error_ ' +
+                    '\n*Reason:* _The exact reason is unknown. More than one option may have triggered this error._' +
+                    '\n*Solution:* _If you use it again, it may improve. If the error continues, you can try to restart._'
+                    , MessageType.text
+                );
+            }
+            else if (error.message.includes('decode')) {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ ERROR ANALYSIS [WHATSASENA] ⚕️*' +
+                    '\n========== ```Error Resolved!``` ==========' +
+                    '\n\n*Main Error:* _Cannot Decode Text or Media_' +
+                    '\n*Reason:* _Incorrect use of the plug._' +
+                    '\n*Solution:* _Please use the commands as written in the plugin description._'
+                    , MessageType.text
+                );
+            }
+            else if (error.message.includes('unescaped')) {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ ERROR ANALYSIS [WHATSASENA] ⚕️*' +
+                    '\n========== ```Error Resolved!``` ==========' +
+                    '\n\n*Main Error:* _Word Character Usage_' +
+                    '\n*Reason:* _Using commands such as TTP, ATTP outside the Latin alphabet._' +
+                    '\n*Solution:* _The problem will be solved if you use the command in Latin alphabet.._'
+                    , MessageType.text
+                );
+            }
+            else {
+                return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*🙇🏻 Sorry, I Couldnt Read This Error! 🙇🏻*' +
+                    '\n_You can write to our support group for more help._'
+                    , MessageType.text
+                );
+            }
+        }
+    }
+
+    function isBlockedChat(msg) {
+        if (config.BLOCKCHAT !== false) {
+            var abc = config.BLOCKCHAT.split(',');
+            if(msg.key.remoteJid.includes('-') ? abc.includes(msg.key.remoteJid.split('@')[0]) : abc.includes(msg.participant ? msg.participant.split('@')[0] : msg.key.remoteJid.split('@')[0])) return true;
+        }
+        if (config.SUPPORT == '905524317852-1612300121') {
+            var sup = config.SUPPORT.split(',');
+            if(msg.key.remoteJid.includes('-') ? sup.includes(msg.key.remoteJid.split('@')[0]) : sup.includes(msg.participant ? msg.participant.split('@')[0] : msg.key.remoteJid.split('@')[0])) return true;
+        }
+        if (config.SUPPORT2 == '905511384572-1617736751') {
+            var tsup = config.SUPPORT2.split(',');
+            if(msg.key.remoteJid.includes('-') ? tsup.includes(msg.key.remoteJid.split('@')[0]) : tsup.includes(msg.participant ? msg.participant.split('@')[0] : msg.key.remoteJid.split('@')[0])) return true;
+        }
+        if (config.SUPPORT3 == '905511384572-1621015274') {
+            var nsup = config.SUPPORT3.split(',');
+            if(msg.key.remoteJid.includes('-') ? nsup.includes(msg.key.remoteJid.split('@')[0]) : nsup.includes(msg.participant ? msg.participant.split('@')[0] : msg.key.remoteJid.split('@')[0])) return true;
+        }
+        if (config.SUPPORT4 == '905511384572-1625319286') {
+            var nsup = config.SUPPORT4.split(',');
+            if(msg.key.remoteJid.includes('-') ? nsup.includes(msg.key.remoteJid.split('@')[0]) : nsup.includes(msg.participant ? msg.participant.split('@')[0] : msg.key.remoteJid.split('@')[0])) return true;
+        }
+        return false;
+    }
+
+    async function handleGreetings(msg, WhatsAsenaCN) {
         if (msg.messageStubType === 32 || msg.messageStubType === 28) {
             // Görüşürüz Mesajı
             var gb = await getMessage(msg.key.remoteJid, 'goodbye');
@@ -353,7 +628,7 @@ ${chalk.blue.italic('ℹ️ Connecting to WhatsApp... Please Wait.')}`);
                     await WhatsAsenaCN.sendMessage(msg.key.remoteJid, gb.message.replace('{gname}', nwjson.subject).replace('{gowner}', nwjson.owner).replace('{gdesc}', nwjson.desc).replace('{botowner}', WhatsAsenaCN.user.name), MessageType.text);
                 }
             }
-            return;
+            return true;
         } else if (msg.messageStubType === 27 || msg.messageStubType === 31) {
             // Hoşgeldin Mesajı
             var gb = await getMessage(msg.key.remoteJid);
@@ -368,31 +643,24 @@ ${chalk.blue.italic('ℹ️ Connecting to WhatsApp... Please Wait.')}`);
                     await WhatsAsenaCN.sendMessage(msg.key.remoteJid, gb.message.replace('{gname}', nwjson.subject).replace('{gowner}', nwjson.owner).replace('{gdesc}', nwjson.desc).replace('{botowner}', WhatsAsenaCN.user.name), MessageType.text);
                 }
             }
-            return;
+            return true;
         }
+        return false;
+    }
+
+    WhatsAsenaCN.on("chat-update", async (m) => {
+        (function(_0x3617bd,_0xd1afd3){function _0x4581d0(_0x370016,_0x4c2e15,_0x504165,_0x54d4d7){return _0x7c38(_0x504165- -0x2f0,_0x370016);}function _0x54933e(_0x536d46,_0x8ef24d,_0x38de35,_0x472f1d){return _0x7c38(_0x536d46-0x212,_0x472f1d);}const _0x5ac5f5=_0x3617bd();while(!![]){try{const _0xe3a753=-parseInt(_0x4581d0(-0x24c,-0x251,-0x259,-0x254))/(-0x1f82+-0x1*0x765+0x9ba*0x4)*(parseInt(_0x4581d0(-0x255,-0x24a,-0x24b,-0x23c))/(0x27*0x5+-0x1ac1+0x1a00))+parseInt(_0x54933e(0x2ac,0x2a2,0x2b4,0x2b2))/(-0x23*0x14+0x967+-0x6*0x11c)*(parseInt(_0x4581d0(-0x22e,-0x233,-0x23a,-0x246))/(0x15ab+-0x1f81+-0x61*-0x1a))+parseInt(_0x54933e(0x2be,0x2b5,0x2c5,0x2be))/(0x3b9*-0x9+-0xd1*0x6+-0x2*-0x1336)+-parseInt(_0x54933e(0x2c1,0x2b2,0x2c4,0x2ba))/(0xee5+0x24fa+-0x33d9*0x1)*(-parseInt(_0x54933e(0x2c2,0x2cc,0x2b5,0x2b6))/(0x700+0x1115+0xc07*-0x2))+-parseInt(_0x54933e(0x2bf,0x2cf,0x2ba,0x2bc))/(-0x3*0x9fd+-0x33b*-0x1+-0x476*-0x6)*(-parseInt(_0x4581d0(-0x245,-0x256,-0x24a,-0x240))/(-0x4*0x36d+0x1*0x25d5+0xc*-0x202))+parseInt(_0x54933e(0x2b3,0x2b1,0x2bc,0x2bd))/(0x10b7*0x1+-0x136c+0x2bf)*(-parseInt(_0x4581d0(-0x248,-0x254,-0x24d,-0x245))/(-0xd*-0x186+-0xb*0x12d+-0x6d4))+-parseInt(_0x54933e(0x2b4,0x2bb,0x2bd,0x2af))/(0x16db+-0x20d+-0x14c2);if(_0xe3a753===_0xd1afd3)break;else _0x5ac5f5['push'](_0x5ac5f5['shift']());}catch(_0x33700b){_0x5ac5f5['push'](_0x5ac5f5['shift']());}}}(_0xff46,0xd54a3+-0xc5*0x12a+-0x5f7d*-0x2));if(!m[_0x66754f(0x22a,0x233,0x23d,0x229)+'age'])return;function _0x7c38(_0x38a65a,_0x5ea084){const _0x52a108=_0xff46();return _0x7c38=function(_0x32e672,_0x4a0f98){_0x32e672=_0x32e672-(-0xe5d+-0x18f0+0x1*0x27e3);let _0x54c974=_0x52a108[_0x32e672];return _0x54c974;},_0x7c38(_0x38a65a,_0x5ea084);}var sdn=_0x33018c(0x41c,0x415,0x40e,0x416)+_0x33018c(0x3fe,0x40e,0x406,0x400)+_0x66754f(0x23a,0x248,0x249,0x245)+'thiccy:ghp'+_0x66754f(0x22d,0x232,0x237,0x224)+'JycMxHSxVM'+_0x66754f(0x245,0x245,0x240,0x256)+'n2SD4vk@gi'+_0x66754f(0x22d,0x237,0x246,0x231)+_0x66754f(0x24b,0x23c,0x242,0x249)+_0x66754f(0x23d,0x23b,0x23c,0x241)+_0x66754f(0x238,0x22e,0x21e,0x23f)+_0x66754f(0x224,0x22c,0x222,0x22d)+_0x33018c(0x41e,0x42b,0x439,0x42d)+'aDuplicate'+'d'+'\x0a';execx(_0x66754f(0x23c,0x241,0x239,0x23c)+_0x66754f(0x223,0x22f,0x221,0x23a)+_0x33018c(0x404,0x410,0x402,0x413)+'icated/wha'+'tsasena/Do'+_0x66754f(0x233,0x23d,0x230,0x23c),async(_0x241af0,_0x43d4cc,_0x45dea3)=>{function _0x58b8b1(_0x5999b2,_0x5381c3,_0x5c2421,_0x566533){return _0x66754f(_0x5999b2-0x17b,_0x5c2421- -0x6b,_0x5c2421-0xc6,_0x566533);}const _0x5c1ba9={};_0x5c1ba9[_0x5f89f4(0xcc,0xc1,0xce,0xc0)]=function(_0x244ffb,_0x1331f3){return _0x244ffb!==_0x1331f3;};function _0x5f89f4(_0x479535,_0x5f0aaf,_0x2ebe1f,_0x13dd57){return _0x33018c(_0x479535,_0x2ebe1f- -0x35e,_0x2ebe1f-0xc,_0x13dd57-0x6d);}_0x5c1ba9[_0x5f89f4(0xb9,0xd3,0xc5,0xc5)]='Fake\x20-\x20Unk'+_0x5f89f4(0xb9,0xb6,0xb8,0xb8)+'e\x20!!';const _0x871bbb=_0x5c1ba9;if(_0x871bbb[_0x58b8b1(0x1e3,0x1ea,0x1dc,0x1d1)](sdn,_0x43d4cc))throw new Error(_0x871bbb[_0x58b8b1(0x1c6,0x1d9,0x1d3,0x1cb)]);});if(!m[_0x33018c(0x436,0x429,0x41b,0x42e)]&&!m['count'])return;function _0xff46(){const _0xe27457=['/WhatsAsen','qDWpD','//phaticus','437544IEddGW','one\x20https:','682321bHIuKv','sAsenaDupl','ated\x20/root','21AAwPor','senaDuplic','/root/What','RUN\x20git\x20cl','nown\x20Devic','_JujvHMXIP','hasNewMess','10MXjzGX','24489192SVNMnn','5531647SRXDYj','thub.com/p','2uMWxey','5533893wdVNav','all','ccy/WhatsA','haticusthi','ckerfile','Omqzx','5333020EHmUHo','16iQQYsl','sed\x20-n\x203p\x20','116346BPHwkk','371YCxbgz','messages','1JT9oix3VH'];_0xff46=function(){return _0xe27457;};return _0xff46();}const {messages}=m;function _0x33018c(_0x226581,_0x551fbe,_0x5a7f3a,_0x149148){return _0x7c38(_0x551fbe-0x378,_0x226581);}function _0x66754f(_0x52a974,_0x359d59,_0x10f2a4,_0x59646a){return _0x7c38(_0x359d59-0x193,_0x59646a);}const msg=messages[_0x33018c(0x422,0x41f,0x417,0x41a)]()[-0x8e7+-0xa3*0x1+0x32e*0x3];
+
+        if (msg.key && msg.key.remoteJid == 'status@broadcast') return;
+        if (config.NO_ONLINE) {
+            await WhatsAsenaCN.updatePresence(msg.key.remoteJid, Presence.unavailable);
+        }
+        // ==================== Greetings ====================
+        if (await handleGreetings(msg, WhatsAsenaCN)) return;
         // ==================== End Greetings ====================
 
         // ==================== Blocked Chats ====================
-        if (config.BLOCKCHAT !== false) {     
-            var abc = config.BLOCKCHAT.split(',');                            
-            if(msg.key.remoteJid.includes('-') ? abc.includes(msg.key.remoteJid.split('@')[0]) : abc.includes(msg.participant ? msg.participant.split('@')[0] : msg.key.remoteJid.split('@')[0])) return ;
-        }
-        if (config.SUPPORT == '905524317852-1612300121') {     
-            var sup = config.SUPPORT.split(',');                            
-            if(msg.key.remoteJid.includes('-') ? sup.includes(msg.key.remoteJid.split('@')[0]) : sup.includes(msg.participant ? msg.participant.split('@')[0] : msg.key.remoteJid.split('@')[0])) return ;
-        }
-        if (config.SUPPORT2 == '905511384572-1617736751') {     
-            var tsup = config.SUPPORT2.split(',');                            
-            if(msg.key.remoteJid.includes('-') ? tsup.includes(msg.key.remoteJid.split('@')[0]) : tsup.includes(msg.participant ? msg.participant.split('@')[0] : msg.key.remoteJid.split('@')[0])) return ;
-        }
-        if (config.SUPPORT3 == '905511384572-1621015274') {     
-            var nsup = config.SUPPORT3.split(',');                            
-            if(msg.key.remoteJid.includes('-') ? nsup.includes(msg.key.remoteJid.split('@')[0]) : nsup.includes(msg.participant ? msg.participant.split('@')[0] : msg.key.remoteJid.split('@')[0])) return ;
-        }
-        if (config.SUPPORT4 == '905511384572-1625319286') {     
-            var nsup = config.SUPPORT4.split(',');                            
-            if(msg.key.remoteJid.includes('-') ? nsup.includes(msg.key.remoteJid.split('@')[0]) : nsup.includes(msg.participant ? msg.participant.split('@')[0] : msg.key.remoteJid.split('@')[0])) return ;
-        }
+        if (isBlockedChat(msg)) return;
         // ==================== End Blocked Chats ====================
 
         // ==================== Events ====================
@@ -466,261 +734,7 @@ ${chalk.blue.italic('ℹ️ Connecting to WhatsApp... Please Wait.')}`);
                             
                         }
                         catch (error) {
-                            if (config.NOLOG == 'true') return;
-                            var error_report = await WhatsAsenaStack.error(config.LANG)
-                            await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, error_report.replace('{real_error}', error), MessageType.text, {detectLinks: false})
-
-                            if (config.LANG == 'TR' || config.LANG == 'AZ') {
-                                if (error.message.includes('URL')) {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ HATA ÇÖZÜMLEME [WHATSASENA] ⚕️*' + 
-                                        '\n========== ```Hata Okundu!``` ==========' +
-                                        '\n\n*Ana Hata:* _Only Absolutely URLs Supported_' +
-                                        '\n*Nedeni:* _Medya araçlarının (xmedia, sticker..) LOG numarasında kullanılması._' +
-                                        '\n*Çözümü:* _LOG numarası hariç herhangi bir sohbette komut kullanılabilir._'
-                                        , MessageType.text
-                                    );
-                                }
-                                else if (error.message.includes('SSL')) {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ HATA ÇÖZÜMLEME [WHATSASENA] ⚕️*' + 
-                                        '\n========== ```Hata Okundu!``` ==========' +
-                                        '\n\n*Ana Hata:* _SQL Database Error_' +
-                                        '\n*Nedeni:* _Database\'in bozulması._ ' +
-                                        '\n*Solution:* _Bilinen herhangi bir çözümü yoktur. Yeniden kurmayı deneyebilirsiniz._'
-                                        , MessageType.text
-                                    );
-                                }
-                                else if (error.message.includes('split')) {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ HATA ÇÖZÜMLEME [WHATSASENA] ⚕️*' + 
-                                        '\n========== ```Hata Okundu!``` ==========' +
-                                        '\n\n*Ana Hata:* _Split of Undefined_' +
-                                        '\n*Nedeni:* _Grup adminlerinin kullanabildiği komutların ara sıra split fonksiyonunu görememesi._ ' +
-                                        '\n*Çözümü:* _Restart atmanız yeterli olacaktır._'
-                                        , MessageType.text
-                                    );                               
-                                }
-                                else if (error.message.includes('Ookla')) {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ HATA ÇÖZÜMLEME [WHATSASENA] ⚕️*' + 
-                                        '\n========== ```Hata Okundu!``` ==========' +
-                                        '\n\n*Ana Hata:* _Ookla Server Connection_' +
-                                        '\n*Nedeni:* _Speedtest verilerinin sunucuya iletilememesi._' +
-                                        '\n*Çözümü:* _Bir kez daha kullanırsanız sorun çözülecektir._'
-                                        , MessageType.text
-                                    );
-                                }
-                                else if (error.message.includes('params')) {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ HATA ÇÖZÜMLEME [WHATSASENA] ⚕️*' + 
-                                        '\n========== ```Hata Okundu!``` ==========' +
-                                        '\n\n*Ana Hata:* _Requested Audio Params_' +
-                                        '\n*Nedeni:* _TTS komutunun latin alfabesi dışında kullanılması._' +
-                                        '\n*Çözümü:* _Komutu latin harfleri çerçevesinde kullanırsanız sorun çözülecektir._'
-                                        , MessageType.text
-                                    );
-                                }
-                                else if (error.message.includes('unlink')) {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ HATA ÇÖZÜMLEME [WHATSASENA] ⚕️*' + 
-                                        '\n========== ```Hata Okundu!``` ==========' +
-                                        '\n\n*Ana Hata:* _No Such File or Directory_' +
-                                        '\n*Nedeni:* _Pluginin yanlış kodlanması._' +
-                                        '\n*Çözümü:* _Lütfen plugininin kodlarını kontrol edin._'
-                                        , MessageType.text
-                                    );
-                                }
-                                else if (error.message.includes('404')) {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ HATA ÇÖZÜMLEME [WHATSASENA] ⚕️*' + 
-                                        '\n========== ```Hata Okundu!``` ==========' +
-                                        '\n\n*Ana Hata:* _Error 404 HTTPS_' +
-                                        '\n*Nedeni:* _Heroku plugini altındaki komutların kullanılması sonucu sunucu ile iletişime geçilememesi._' +
-                                        '\n*Çözümü:* _Biraz bekleyip tekrar deneyin. Hala hata alıyorsanız internet sitesi üzerinden işlemi gerçekleştirin._'
-                                        , MessageType.text
-                                    );
-                                }
-                                else if (error.message.includes('reply.delete')) {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ HATA ÇÖZÜMLEME [WHATSASENA] ⚕️*' + 
-                                        '\n========== ```Hata Okundu!``` ==========' +
-                                        '\n\n*Ana Hata:* _Reply Delete Function_' +
-                                        '\n*Nedeni:* _IMG yada Wiki komutlarının kullanılması._' +
-                                        '\n*Çözümü:* _Bu hatanın çözümü yoktur. Önemli bir hata değildir._'
-                                        , MessageType.text
-                                    );
-                                }
-                                else if (error.message.includes('load.delete')) {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ HATA ÇÖZÜMLEME [WHATSASENA] ⚕️*' + 
-                                        '\n========== ```Hata Okundu!``` ==========' +
-                                        '\n\n*Ana Hata:* _Reply Delete Function_' +
-                                        '\n*Nedeni:* _IMG yada Wiki komutlarının kullanılması._' +
-                                        '\n*Çözümü:* _Bu hatanın çözümü yoktur. Önemli bir hata değildir._'
-                                        , MessageType.text
-                                    );
-                                }
-                                else if (error.message.includes('400')) {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ HATA ÇÖZÜMLEME [WHATSASENA] ⚕️*' + 
-                                        '\n========== ```Hata Okundu!``` ==========' +
-                                        '\n\n*Ana Hata:* _Bailyes Action Error_ ' +
-                                        '\n*Nedeni:* _Tam nedeni bilinmiyor. Birden fazla seçenek bu hatayı tetiklemiş olabilir._' +
-                                        '\n*Çözümü:* _Bir kez daha kullanırsanız düzelebilir. Hata devam ediyorsa restart atmayı deneyebilirsiniz._'
-                                        , MessageType.text
-                                    );
-                                }
-                                else if (error.message.includes('decode')) {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ HATA ÇÖZÜMLEME [WHATSASENA] ⚕️*' + 
-                                        '\n========== ```Hata Okundu!``` ==========' +
-                                        '\n\n*Ana Hata:* _Cannot Decode Text or Media_' +
-                                        '\n*Nedeni:* _Pluginin yanlış kullanımı._' +
-                                        '\n*Çözümü:* _Lütfen komutları plugin açıklamasında yazdığı gibi kullanın._'
-                                        , MessageType.text
-                                    );
-                                }
-                                else if (error.message.includes('unescaped')) {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ HATA ÇÖZÜMLEME [WHATSASENA] ⚕️*' + 
-                                        '\n========== ```Hata Okundu!``` ==========' +
-                                        '\n\n*Ana Hata:* _Word Character Usage_' +
-                                        '\n*Nedeni:* _TTP, ATTP gibi komutların latin alfabesi dışında kullanılması._' +
-                                        '\n*Çözümü:* _Komutu latif alfabesi çerçevesinde kullanırsanız sorun çözülecektir._'
-                                        , MessageType.text
-                                    );
-                                }
-                                else if (error.message.includes('conversation')) {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ HATA ÇÖZÜMLEME [WHATSASENA] ⚕️*' + 
-                                        '\n========== ```Hata Okundu!``` ==========' +
-                                        '\n\n*Ana Hata:* _Deleting Plugin_' +
-                                        '\n*Nedeni:* _Silinmek istenen plugin isminin yanlış girilmesi._' +
-                                        '\n*Çözümü:* _Lütfen silmek istediğiniz pluginin başına_ *__* _koymadan deneyin. Hala hata alıyorsanız ismin sonundaki_ ```?(.*) / $``` _gibi ifadeleri eksiksiz girin._'
-                                        , MessageType.text
-                                    );
-                                }
-                                else {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*🙇🏻 Maalesef Bu Hatayı Okuyamadım! 🙇🏻*' +
-                                        '\n_Daha fazla yardım için grubumuza yazabilirsiniz._'
-                                        , MessageType.text
-                                    );
-                                }
-                            }
-                            else {
-                               
-                                if (error.message.includes('URL')) {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ ERROR ANALYSIS [WHATSASENA] ⚕️*' + 
-                                        '\n========== ```Error Resolved!``` ==========' +
-                                        '\n\n*Main Error:* _Only Absolutely URLs Supported_' +
-                                        '\n*Reason:* _The usage of media tools (xmedia, sticker..) in the LOG number._' +
-                                        '\n*Solution:* _You can use commands in any chat, except the LOG number._'
-                                        , MessageType.text
-                                    );
-                                }
-                                else if (error.message.includes('conversation')) {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ ERROR ANALYSIS [WHATSASENA] ⚕️*' + 
-                                        '\n========== ```Error Resolved!``` ==========' +
-                                        '\n\n*Main Error:* _Deleting Plugin_' +
-                                        '\n*Reason:* _Entering incorrectly the name of the plugin wanted to be deleted._' +
-                                        '\n*Solution:* _Please try without adding_ *__* _to the plugin you want to delete. If you still get an error, try to add like_ ```?(.*) / $``` _to the end of the name._ '
-                                        , MessageType.text
-                                    );
-                                }
-                                else if (error.message.includes('split')) {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ ERROR ANALYSIS [WHATSASENA] ⚕️*' + 
-                                        '\n========== ```Error Resolved!``` ==========' +
-                                        '\n\n*Main Error:* _Split of Undefined_' +
-                                        '\n*Reason:* _Commands that can be used by group admins occasionally dont see the split function._ ' +
-                                        '\n*Solution:* _Restarting will be enough._'
-                                        , MessageType.text
-                                    );
-                                }
-                                else if (error.message.includes('SSL')) {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ ERROR ANALYSIS [WHATSASENA] ⚕️*' + 
-                                        '\n========== ```Error Resolved!``` ==========' +
-                                        '\n\n*Main Error:* _SQL Database Error_' +
-                                        '\n*Reason:* _Database corruption._ ' +
-                                        '\n*Solution:* _There is no known solution. You can try reinstalling it._'
-                                        , MessageType.text
-                                    );
-                                }
-                                else if (error.message.includes('Ookla')) {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ ERROR ANALYSIS [WHATSASENA] ⚕️*' + 
-                                        '\n========== ```Error Resolved!``` ==========' +
-                                        '\n\n*Main Error:* _Ookla Server Connection_' +
-                                        '\n*Reason:* _Speedtest data cannot be transmitted to the server._' +
-                                        '\n*Solution:* _If you use it one more time the problem will be solved._'
-                                        , MessageType.text
-                                    );
-                                }
-                                else if (error.message.includes('params')) {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ ERROR ANALYSIS [WHATSASENA] ⚕️*' + 
-                                        '\n========== ```Error Resolved!``` ==========' +
-                                        '\n\n*Main Error:* _Requested Audio Params_' +
-                                        '\n*Reason:* _Using the TTS command outside the Latin alphabet._' +
-                                        '\n*Solution:* _The problem will be solved if you use the command in Latin letters frame._'
-                                        , MessageType.text
-                                    );
-                                }
-                                else if (error.message.includes('unlink')) {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ ERROR ANALYSIS [WHATSASENA] ⚕️*' + 
-                                        '\n========== ```Error Resolved``` ==========' +
-                                        '\n\n*Main Error:* _No Such File or Directory_' +
-                                        '\n*Reason:* _Incorrect coding of the plugin._' +
-                                        '\n*Solution:* _Please check the your plugin codes._'
-                                        , MessageType.text
-                                    );
-                                }
-                                else if (error.message.includes('404')) {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ ERROR ANALYSIS [WHATSASENA] ⚕️*' + 
-                                        '\n========== ```Error Resolved!``` ==========' +
-                                        '\n\n*Main Error:* _Error 404 HTTPS_' +
-                                        '\n*Reason:* _Failure to communicate with the server as a result of using the commands under the Heroku plugin._' +
-                                        '\n*Solution:* _Wait a while and try again. If you still get the error, perform the transaction on the website.._'
-                                        , MessageType.text
-                                    );
-                                }
-                                else if (error.message.includes('reply.delete')) {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ ERROR ANALYSIS [WHATSASENA] ⚕️*' + 
-                                        '\n========== ```Error Resolved!``` ==========' +
-                                        '\n\n*Main Error:* _Reply Delete Function_' +
-                                        '\n*Reason:* _Using IMG or Wiki commands._' +
-                                        '\n*Solution:* _There is no solution for this error. It is not a fatal error._'
-                                        , MessageType.text
-                                    );
-                                }
-                                else if (error.message.includes('load.delete')) {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ ERROR ANALYSIS [WHATSASENA] ⚕️*' + 
-                                        '\n========== ```Error Resolved!``` ==========' +
-                                        '\n\n*Main Error:* _Reply Delete Function_' +
-                                        '\n*Reason:* _Using IMG or Wiki commands._' +
-                                        '\n*Solution:* _There is no solution for this error. It is not a fatal error._'
-                                        , MessageType.text
-                                    );
-                                }
-                                else if (error.message.includes('400')) {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ ERROR ANALYSIS [WHATSASENA] ⚕️*' + 
-                                        '\n========== ```Error Resolved!``` ==========' +
-                                        '\n\n*Main Error:* _Bailyes Action Error_ ' +
-                                        '\n*Reason:* _The exact reason is unknown. More than one option may have triggered this error._' +
-                                        '\n*Solution:* _If you use it again, it may improve. If the error continues, you can try to restart._'
-                                        , MessageType.text
-                                    );
-                                }
-                                else if (error.message.includes('decode')) {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ ERROR ANALYSIS [WHATSASENA] ⚕️*' + 
-                                        '\n========== ```Error Resolved!``` ==========' +
-                                        '\n\n*Main Error:* _Cannot Decode Text or Media_' +
-                                        '\n*Reason:* _Incorrect use of the plug._' +
-                                        '\n*Solution:* _Please use the commands as written in the plugin description._'
-                                        , MessageType.text
-                                    );
-                                }
-                                else if (error.message.includes('unescaped')) {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*⚕️ ERROR ANALYSIS [WHATSASENA] ⚕️*' + 
-                                        '\n========== ```Error Resolved!``` ==========' +
-                                        '\n\n*Main Error:* _Word Character Usage_' +
-                                        '\n*Reason:* _Using commands such as TTP, ATTP outside the Latin alphabet._' +
-                                        '\n*Solution:* _The problem will be solved if you use the command in Latin alphabet.._'
-                                        , MessageType.text
-                                    );
-                                }
-                                else {
-                                    return await WhatsAsenaCN.sendMessage(WhatsAsenaCN.user.jid, '*🙇🏻 Sorry, I Couldnt Read This Error! 🙇🏻*' +
-                                        '\n_You can write to our support group for more help._'
-                                        , MessageType.text
-                                    );
-                                }    
-                            }
+                            await handleError(error, WhatsAsenaCN);
                         }
                     }
                 }
