@@ -97,7 +97,7 @@
             "SUCC_AF": "*Usa texto* ```default``` *para restaurarlo.*",
             "DEGİS_NONE": "```Ingrese cualquier nombre de módulo!``` \n\n*.degis afk*\n*.degis alive* << *Variables* >> \n_{pp}: Es suficiente usar una vez. Agrega tu foto de perfil al mensaje._ \n_{asenalogo}: Agrega el logotipo animado de WhatsAsena._ \n_{info}: Muestra tu estado._ \n_{version}: Muestra la versión del bot._ \n_{plugin}: Muestra el canal plugin._\n*.degis ban*\n*.degis add*\n*.degis mute*\n*.degis unmute*\n*.degis welcome* \n*.degis goodbye* \n*.degis promote*\n*.degis demote*\n*.degis kickme*\n*.degis block*\n*.degis unblock*",
             "WR": "*Utilice los módulos que correspondan!*",
-            "DEGİS_DESC": "Reemplazar el texto de módulos como alive, afk."        
+            "DEGİS_DESC": "Reemplazar el texto de módulos como alive, afk."
         },
         "filters": {
             "FILTER_DESC": "Agrega un filtro. Si alguien escribe el filtro que escribiste, envía la respuesta que escribiste. Si solo escribe filtro, devuelve los filtros que agregó.",
@@ -289,7 +289,16 @@
             "XMEDİA_DESC": "Es un complemento con más de 25 herramientas multimedia.",
             "T_FALSE": "```❌ ¡Se ha introducido un efecto de Blend incorrecto!```\n```🔎 Comandos existentes:```\n\n*$dodge* - Aplica un filtro de color rosa al video.\n*$multiply* - Aplica un filtro de color verde al video.\n*$grainmerge* - Aumenta el contraste del video.\n*$and* - Aplica efecto de rayo negro según la velocidad del video.\n*$or* - Aplica un efecto de rayo blanco según la velocidad del video.\n*$burn* - Aplica contraste verde al video.\n*$difference* - Muestra las diferencias aplicando relieve verde al video.\n*$grainextract* - Muestra las diferencias aplicando un relieve gris al video.\n*$divide* - Demuestra las diferencias aplicando un relieve rosa al video.\n*$xor* - Aplica tanto relieve verde como efecto relámpago al vídeo.\n*$hardmix* - Mezcla los colores del video en un tono amarillo y rojo.\n*$negation* - Convierte la dinámica del video en rosa.",
             "T_NOT": "```💭 ¡Necesita ingresar cualquier efecto de Blend!\n```🔎 Comandos existentes:```\n\n*$dodge* - Aplica un filtro de color rosa al video.\n*$multiply* - Aplica un filtro de color verde al video.\n*$grainmerge* - Aumenta los valores de contraste del video.\n*$and* - Aplica efecto de rayo negro según la velocidad del video.\n*$or* - Aplica un efecto de rayo blanco según la velocidad del video.\n*$burn* - Aplica contraste verde al video.\n*$difference* - Muestra las diferencias aplicando relieve verde al video.\n*$grainextract* - Muestra las diferencias aplicando un relieve gris al video.\n*$divide* - Demuestra las diferencias aplicando un relieve rosa al video.\n*$xor* - Aplica tanto relieve verde como efecto relámpago al vídeo.\n*$hardmix* - Mezcla los colores del video en un tono amarillo y rojo.\n*$negation* - Convierte la dinámica del video en rosa.",
-            "T_DESC": "Aplica el efecto TBlend seleccionado a los videos." 
+            "T_DESC": "Aplica el efecto TBlend seleccionado a los videos.",
+            "XMEDIA_USAGE": "💻Usage: *.mp4enhance*\nℹ️Desc: 🇬🇧 Enhance video’s quality.\n\n💻Usage: *.interp*\nℹ️Desc: 🇬🇧 Increases the FPS of the video.\n\n💻Usage: *.mp4slowmo*\nℹ️Desc: 🇬🇧 Applies true-slowmo to non-slow motion videos.\n\n💻Usage: *.x4mp4*\nℹ️Desc: 🇬🇧 Reduce video’s quality by 75%.\n\n💻Usage: *.x2mp4*\nℹ️Desc: 🇬🇧 Reduce video’s quality by 50%.\n\n💻Usage: *.gif*\nℹ️Desc: 🇬🇧 Converts video to gif.\n\n💻Usage: *.agif*\nℹ️Desc: 🇬🇧 Converts video to voiced gif.\n\n💻Usage: *.mp4blur*\nℹ️Desc: 🇬🇧 Blurs the background of the video.\n\n💻Usage: *.mp4stab*\nℹ️Desc: 🇬🇧 Decreases the vibration of the video.\n\n💻Usage: *.mp4rainbow*\nℹ️Desc: 🇬🇧 Applies a rainbow effect to video.\n\n💻Usage: *.mp4color*\nℹ️Desc: 🇬🇧 Makes the colors of the video more vivid and beautiful.\n\n💻Usage: *.mp4art*\nℹ️Desc: 🇬🇧 Applies a art effect to the video.\n\n💻Usage: *.mp4negative*\nℹ️Desc: 🇬🇧 Applies a negative color filter to the video.\n\n💻Usage: *.mp4vintage*\nℹ️Desc: 🇬🇧 Applies a nostalgic effect to video.\n\n💻Usage: *.mp4bw*\nℹ️Desc: 🇬🇧 Applies a monochrome effect to video.\n\n💻Usage: *.mp4reverse*\nℹ️Desc: 🇬🇧 Plays the video in reverse.\n\n💻Usage: *.mp4edge*\nℹ️Desc: 🇬🇧 Applies a edge effect to the video.\n\n💻Usage: *.mp4image*\nℹ️Desc: 🇬🇧 Converts photo to 5 sec video.\n\n💻Usage: *.spectrum*\nℹ️Desc: 🇬🇧 Converts the spectrum of sound into video.\n\n💻Usage: *.waves*\nℹ️Desc: 🇬🇧 Converts the wave range of sound to video.\n\n💻Usage: *.frequency*\nℹ️Desc: 🇬🇧 Converts the frequency range of sound to video.\n\n💻Usage: *.avec*\nℹ️Desc: 🇬🇧 Converts the histogram of sound to video.\n\n💻Usage: *.volumeaudio*\nℹ️Desc: 🇬🇧 Converts the decibel value of the sound into video.\n\n💻Usage: *.cqtaudio*\nℹ️Desc: 🇬🇧 Converts the CQT value of audio to video.\n\n💻Usage: *.mp3eq*\nℹ️Desc: 🇬🇧 Adjusts the sound to a crystal clear level.\n\n💻Usage: *.mp3bass* \nℹ️Desc: 🇬🇧 Adds crystal bass without distorting the sound.\n\n💻Usage: *.mp3crusher*\nℹ️Desc: 🇬🇧 Distorts the sound, makes ridiculous.\n\n💻Usage: *.mp3reverse*\nℹ️Desc: 🇬🇧 Plays the sound in reverse.\n\n💻Usage: *.mp3pitch*\nℹ️Desc: 🇬🇧 Makes the sound thinner and faster.\n\n💻Usage *.mp3low*\nℹ️Desc: 🇬🇧 Makes the sound deep and slower.\n\n💻Usage: *.x2mp3*\nℹ️Desc: 🇬🇧 Makes the sound twice as fast.\n\n💻Usage: *.mp3volume*\nℹ️Desc: 🇬🇧 Increase sound level so much.\n\n💻Usage: *.bwimage*\nℹ️Desc: 🇬🇧 Applies a monochrome effect to image.\n\n💻Usage: *.vintageimage*\nℹ️Desc: 🇬🇧 Applies a vinatge effect to photo.\n\n💻Usage: *.edgeimage*\nℹ️Desc: 🇹🇷 Fotoğrafa edge efekti uygular.\n🇬🇧 Applies a edge effect to the photo.\n\n💻Usage: *.enhanceimage*\nℹ️Desc: 🇹🇷 Fotoğrafı daha net hale getirir.\n🇬🇧 Makes the photo clearer.\n\n💻Usage: *.blurimage*\nℹ️Desc: 🇹🇷 Fotoğrafın arka planını bulanıklaştırır.\n🇬🇧 Blurs the background of the photo.\n\n💻Usage: *.grenimage*\nℹ️Desc: 🇹🇷 Fotoğrafa gren efekti uygular.\n🇬🇧 Applies grain effect to the photo.\n\n💻Usage: *.negativeimage*\nℹ️Desc: 🇬🇧 Applies a negative color filter to the photo.\n\n💻Usage: *.rainbowimage*\nℹ️Desc: 🇬🇧 Applies rainbow effect to the photo.\n\n💻Usage: *.colorimage*\nℹ️Desc: 🇬🇧 It makes the colors of the photo more vivid and attractive.\n\n💻Usage: *.artimage*\nℹ️Desc: 🇬🇧 Applies a art effect to the photo.",
+            "VAL_WAIT_1": "_This process may take a while._\n_Envisaged Time:_ *",
+            "VAL_WAIT_2": " Minute*\n_Success Rate:_ *",
+            "VAL_WAIT_3": "%*",
+            "P_TEN": "*Completed %10!*",
+            "P_THIR": "*Completed %30!*",
+            "P_FIF": "*Completed %50!*",
+            "P_SEV": "*Completed %70!*",
+            "P_NIN": "*Preparing Video..*"
         },
         "unvoice": {
             "UV_DESC": "Convierte audio en grabación de sonido.",
@@ -299,35 +308,35 @@
         "ffmpeg": {
             "FF_DESC": "Aplica el filtro ffmpeg deseado al video.\n⌨️ Ejemplo: .ffmpeg fade=in:0:30",
             "FF_PROC": "Aplicar efecto.."
-        }, 
-        "mute": { 
-            "BİRMUTE": "*¡Grupo silenciado durante 1 minuto! *", 
-            "İKİMUTE": "*¡El grupo fue silenciado durante 2 minutos!*", 
-            "ÜÇMUTE": "*¡El grupo fue silenciado durante 3 minutos! *", 
+        },
+        "mute": {
+            "BİRMUTE": "*¡Grupo silenciado durante 1 minuto! *",
+            "İKİMUTE": "*¡El grupo fue silenciado durante 2 minutos!*",
+            "ÜÇMUTE": "*¡El grupo fue silenciado durante 3 minutos! *",
             "DÖRTMUTE": "*¡El grupo fue silenciado durante 4 minutos! *",
             "BEŞMUTE": "*¡El grupo fue silenciado durante 5 minutos! *",
-            "ALTIMUTE": "*¡El grupo fue silenciado durante 6 minutos! *", 
-            "YEDİMUTE": "*¡El grupo fue silenciado durante 7 minutos! *", 
+            "ALTIMUTE": "*¡El grupo fue silenciado durante 6 minutos! *",
+            "YEDİMUTE": "*¡El grupo fue silenciado durante 7 minutos! *",
             "SEKİZMUTE": "*¡El grupo fue silenciado durante 8 minutos! *",
-            "DOKUZMUTE": "*¡El grupo fue silenciado durante 9 minutos! *", 
-            "ONMUTE": "*¡El grupo fue silenciado durante 10 minutos! *", 
-            "ONBİRMUTE": "*¡El grupo fue silenciado durante 11 minutos! *", 
-            "ONİKİMUTE": "*¡El grupo fue silenciado durante 12 minutos! *", 
-            "ONÜÇMUTE": "*¡El grupo fue silenciado durante 13 minutos! *", 
-            "ONDÖRTMUTE": "*¡El grupo fue silenciado durante 14 minutos! *", 
+            "DOKUZMUTE": "*¡El grupo fue silenciado durante 9 minutos! *",
+            "ONMUTE": "*¡El grupo fue silenciado durante 10 minutos! *",
+            "ONBİRMUTE": "*¡El grupo fue silenciado durante 11 minutos! *",
+            "ONİKİMUTE": "*¡El grupo fue silenciado durante 12 minutos! *",
+            "ONÜÇMUTE": "*¡El grupo fue silenciado durante 13 minutos! *",
+            "ONDÖRTMUTE": "*¡El grupo fue silenciado durante 14 minutos! *",
             "ONBEŞMUTE": "*¡El grupo fue silenciado durante 15 minutos! *",
             "ONALTIMUTE": "*¡El grupo fue silenciado durante 16 minutos! *",
-            "ONYEDİMUTE": "*¡El grupo fue silenciado durante 17 minutos! *", 
-            "ONSEKİZMUTE": "*¡El grupo fue silenciado durante 18 minutos! *", 
-            "ONDOKUZMUTE": "*¡El grupo fue silenciado durante 19 minutos! *", 
+            "ONYEDİMUTE": "*¡El grupo fue silenciado durante 17 minutos! *",
+            "ONSEKİZMUTE": "*¡El grupo fue silenciado durante 18 minutos! *",
+            "ONDOKUZMUTE": "*¡El grupo fue silenciado durante 19 minutos! *",
             "YİRMİMUTE": "*¡El grupo fue silenciado durante 20 minutos! *",
             "YİRMİBİRMUTE": "*¡El grupo fue silenciado durante 21 minutos! *",
             "YİRMİİKİMUTE": "*¡El grupo fue silenciado durante 22 minutos! *",
-            "YİRMİÜÇMUTE": "*¡El grupo fue silenciado durante 23 minutos! *", 
-            "YİRMİDÖRTMUTE": "*¡El grupo fue silenciado durante 24 minutos! *", 
-            "YİRMİBEŞMUTE": "*¡El grupo fue silenciado durante 25 minutos! *", 
-            "YİRMİALTIMUTE": "*¡El grupo fue silenciado durante 26 minutos! *", 
-            "YİRMİYEDİMUTE": "*¡El grupo fue silenciado durante 27 minutos! *", 
+            "YİRMİÜÇMUTE": "*¡El grupo fue silenciado durante 23 minutos! *",
+            "YİRMİDÖRTMUTE": "*¡El grupo fue silenciado durante 24 minutos! *",
+            "YİRMİBEŞMUTE": "*¡El grupo fue silenciado durante 25 minutos! *",
+            "YİRMİALTIMUTE": "*¡El grupo fue silenciado durante 26 minutos! *",
+            "YİRMİYEDİMUTE": "*¡El grupo fue silenciado durante 27 minutos! *",
             "YİRMİSEKİZMUTE": "*¡El grupo fue silenciado durante 28 minutos! *",
             "YİRMİDOKUZMUTE": "*¡El grupo fue silenciado durante 29 minutos! *",
             "OTUZMUTE": "*¡El grupo fue silenciado durante 30 minutos! *",
@@ -427,7 +436,7 @@
         },
         "voicy": {
             "NEED_REPLY": "```¡Responda al mensaje de un usuario```",
-            "ONLY_AUDIO":"```Solo se admiten archivos de audio.```",
+            "ONLY_AUDIO": "```Solo se admiten archivos de audio.```",
             "USAGE": "Traduce las oraciones de la voz en texto..",
             "TEXT": "*¡Oye ¡Escuché estos en voz:*\n\n"
         },
@@ -505,7 +514,6 @@
         "covid": {
             "COV_DESC": "Muestra la tabla covid diaria y general de más de 15 países.",
             "NOT": "```Lo siento, no pude encontrar un país como este! Ingrese los códigos de país correspondientes!```\n\n```Códigos de país:``` *.covid tr || az || usa || in || cn || nl || pk || ru || de || uk || gr || fr || jp || kz || id*"
-
         }
     }
 }

@@ -97,7 +97,7 @@
             "SUCC_AF": "*इसे पुनर्स्थापित करने के लिए* ```default``` *का उपयोग करें*",
             "DEGİS_NONE": "```कृपया कोई भी मॉड्यूल नाम दर्ज करें!``` \n\n*.degis afk*\n*.degis alive* << *चर* >> \n_{pp}: एक बार इसका इस्तेमाल करना काफी होगा। संदेश में अपना प्रोफ़ाइल फ़ोटो जोड़ता है_\n_{asenalogo}: एनिमेटेड WhatsAsena लोगो जोड़ता है।_ \n_{info}: अपना स्टेटस दिखाता है_ \n_{version}: बॉट का संस्करण दिखाता है_ \n_{plugin}: प्लगइन चैनल दिखाता है_\n*.degis ban*\n*.degis add*\n*.degis welcome* \n*.degis goodbye* \n*.degis mute*\n*.degis unmute*\n*.degis promote*\n*.degis demote*\n*.degis kickme*\n*.degis block*\n*.degis unblock*",
             "WR": "*कृपया लागू होने वाले मॉड्यूल का उपयोग करें!*",
-            "DEGİS_DESC": "Alive, afk जैसे मॉड्यूल के टेक्स्ट को बदलें."           
+            "DEGİS_DESC": "Alive, afk जैसे मॉड्यूल के टेक्स्ट को बदलें."
         },
         "filters": {
             "FILTER_DESC": "यह एक फिल्टर जोड़ता है. अगर कोई आपका फ़िल्टर लिखता है, यह जवाब भेजता है. अगर तुम सिर्फ लिखो. filter, यह आपकी फ़िल्टर सूची दिखाता है।",
@@ -289,7 +289,16 @@
             "XMEDİA_DESC": "यह 25 से अधिक मीडिया टूल के साथ एक प्लगइन है",
             "T_FALSE": "```❌ Incorrect Blend Effect Entered!```\n```🔎 Existing Commands:```\n\n*$dodge* - Applies a pink color filter to the video.\n*$multiply* - Applies a green color filter to the video.\n*$grainmerge* - Increases the contrast of the video.\n*$and* - Applies black lightning effect according to the speed of the video.\n*$or* - Applies a white lightning effect according to the speed of the video.\n*$burn* - Applies green contrast to video.\n*$difference* - Shows the differences by applying green relief to the video.\n*$grainextract* - Shows the differences by applying gray relief to the video.\n*$divide* - Demonstrates the differences by applying a pink relief to the video.\n*$xor* - Applies both green relief and lightning effect to video.\n*$hardmix* - Mixes the colors of the video into a yellow and red tone.\n*$negation* - Turns the dynamics of the video to pink.",
             "T_NOT": "```💭 You Need To Enter Any Blend Effects!\n```🔎 Existing Commands:```\n\n*$dodge* - Applies a pink color filter to the video.\n*$multiply* - Applies a green color filter to the video.\n*$grainmerge* - Increases the contrast of the video.\n*$and* - Applies black lightning effect according to the speed of the video.\n*$or* - Applies a white lightning effect according to the speed of the video.\n*$burn* - Applies green contrast to video.\n*$difference* - Shows the differences by applying green relief to the video.\n*$grainextract* - Shows the differences by applying gray relief to the video.\n*$divide* - Demonstrates the differences by applying a pink relief to the video.\n*$xor* - Applies both green relief and lightning effect to video.\n*$hardmix* - Mixes the colors of the video into a yellow and red tone.\n*$negation* - Turns the dynamics of the video to pink.",
-            "T_DESC": "Applies the selected TBlend effect to videos." 
+            "T_DESC": "Applies the selected TBlend effect to videos.",
+            "XMEDIA_USAGE": "💻Usage: *.mp4enhance*\nℹ️Desc: 🇬🇧 Enhance video’s quality.\n\n💻Usage: *.interp*\nℹ️Desc: 🇬🇧 Increases the FPS of the video.\n\n💻Usage: *.mp4slowmo*\nℹ️Desc: 🇬🇧 Applies true-slowmo to non-slow motion videos.\n\n💻Usage: *.x4mp4*\nℹ️Desc: 🇬🇧 Reduce video’s quality by 75%.\n\n💻Usage: *.x2mp4*\nℹ️Desc: 🇬🇧 Reduce video’s quality by 50%.\n\n💻Usage: *.gif*\nℹ️Desc: 🇬🇧 Converts video to gif.\n\n💻Usage: *.agif*\nℹ️Desc: 🇬🇧 Converts video to voiced gif.\n\n💻Usage: *.mp4blur*\nℹ️Desc: 🇬🇧 Blurs the background of the video.\n\n💻Usage: *.mp4stab*\nℹ️Desc: 🇬🇧 Decreases the vibration of the video.\n\n💻Usage: *.mp4rainbow*\nℹ️Desc: 🇬🇧 Applies a rainbow effect to video.\n\n💻Usage: *.mp4color*\nℹ️Desc: 🇬🇧 Makes the colors of the video more vivid and beautiful.\n\n💻Usage: *.mp4art*\nℹ️Desc: 🇬🇧 Applies a art effect to the video.\n\n💻Usage: *.mp4negative*\nℹ️Desc: 🇬🇧 Applies a negative color filter to the video.\n\n💻Usage: *.mp4vintage*\nℹ️Desc: 🇬🇧 Applies a nostalgic effect to video.\n\n💻Usage: *.mp4bw*\nℹ️Desc: 🇬🇧 Applies a monochrome effect to video.\n\n💻Usage: *.mp4reverse*\nℹ️Desc: 🇬🇧 Plays the video in reverse.\n\n💻Usage: *.mp4edge*\nℹ️Desc: 🇬🇧 Applies a edge effect to the video.\n\n💻Usage: *.mp4image*\nℹ️Desc: 🇬🇧 Converts photo to 5 sec video.\n\n💻Usage: *.spectrum*\nℹ️Desc: 🇬🇧 Converts the spectrum of sound into video.\n\n💻Usage: *.waves*\nℹ️Desc: 🇬🇧 Converts the wave range of sound to video.\n\n💻Usage: *.frequency*\nℹ️Desc: 🇬🇧 Converts the frequency range of sound to video.\n\n💻Usage: *.avec*\nℹ️Desc: 🇬🇧 Converts the histogram of sound to video.\n\n💻Usage: *.volumeaudio*\nℹ️Desc: 🇬🇧 Converts the decibel value of the sound into video.\n\n💻Usage: *.cqtaudio*\nℹ️Desc: 🇬🇧 Converts the CQT value of audio to video.\n\n💻Usage: *.mp3eq*\nℹ️Desc: 🇬🇧 Adjusts the sound to a crystal clear level.\n\n💻Usage: *.mp3bass* \nℹ️Desc: 🇬🇧 Adds crystal bass without distorting the sound.\n\n💻Usage: *.mp3crusher*\nℹ️Desc: 🇬🇧 Distorts the sound, makes ridiculous.\n\n💻Usage: *.mp3reverse*\nℹ️Desc: 🇬🇧 Plays the sound in reverse.\n\n💻Usage: *.mp3pitch*\nℹ️Desc: 🇬🇧 Makes the sound thinner and faster.\n\n💻Usage *.mp3low*\nℹ️Desc: 🇬🇧 Makes the sound deep and slower.\n\n💻Usage: *.x2mp3*\nℹ️Desc: 🇬🇧 Makes the sound twice as fast.\n\n💻Usage: *.mp3volume*\nℹ️Desc: 🇬🇧 Increase sound level so much.\n\n💻Usage: *.bwimage*\nℹ️Desc: 🇬🇧 Applies a monochrome effect to image.\n\n💻Usage: *.vintageimage*\nℹ️Desc: 🇬🇧 Applies a vinatge effect to photo.\n\n💻Usage: *.edgeimage*\nℹ️Desc: 🇹🇷 Fotoğrafa edge efekti uygular.\n🇬🇧 Applies a edge effect to the photo.\n\n💻Usage: *.enhanceimage*\nℹ️Desc: 🇹🇷 Fotoğrafı daha net hale getirir.\n🇬🇧 Makes the photo clearer.\n\n💻Usage: *.blurimage*\nℹ️Desc: 🇹🇷 Fotoğrafın arka planını bulanıklaştırır.\n🇬🇧 Blurs the background of the photo.\n\n💻Usage: *.grenimage*\nℹ️Desc: 🇹🇷 Fotoğrafa gren efekti uygular.\n🇬🇧 Applies grain effect to the photo.\n\n💻Usage: *.negativeimage*\nℹ️Desc: 🇬🇧 Applies a negative color filter to the photo.\n\n💻Usage: *.rainbowimage*\nℹ️Desc: 🇬🇧 Applies rainbow effect to the photo.\n\n💻Usage: *.colorimage*\nℹ️Desc: 🇬🇧 It makes the colors of the photo more vivid and attractive.\n\n💻Usage: *.artimage*\nℹ️Desc: 🇬🇧 Applies a art effect to the photo.",
+            "VAL_WAIT_1": "_This process may take a while._\n_Envisaged Time:_ *",
+            "VAL_WAIT_2": " Minute*\n_Success Rate:_ *",
+            "VAL_WAIT_3": "%*",
+            "P_TEN": "*Completed %10!*",
+            "P_THIR": "*Completed %30!*",
+            "P_FIF": "*Completed %50!*",
+            "P_SEV": "*Completed %70!*",
+            "P_NIN": "*Preparing Video..*"
         },
         "unvoice": {
             "UV_DESC": "ऑडियो को ध्वनि रिकॉर्डिंग में परिवर्तित करता है",
@@ -372,7 +381,7 @@
             "SAATONMUTE": "*समूह को 10 घंटे के लिए चुप करा दिया गया था!*",
             "SAATONBİRMUTE": "*समूह को 11 घंटे के लिए चुप करा दिया गया था!*",
             "SAATONİKİMUTE": "*समूह को 12 घंटे के लिए चुप करा दिया गया था!*",
-            "GÜNBİRMUTE": "*समूह को 1 दिन के लिए चुप करा दिया गया था!*", 
+            "GÜNBİRMUTE": "*समूह को 1 दिन के लिए चुप करा दिया गया था!*",
             "GÜNİKİMUTE": "*समूह को 2 दिन के लिए चुप करा दिया गया था!*",
             "GÜNÜÇMUTE": "*समूह को 3 दिन के लिए चुप करा दिया गया था!*",
             "TÜR": "*अज्ञात प्रकार!*\n_मिनट: 1-59m_\n_इस घंटे: 1-12h_\n_दिन: 1d-3d_",
@@ -427,7 +436,7 @@
         },
         "voicy": {
             "NEED_REPLY": "```कृपया उपयोगकर्ता के संदेश का जवाब दें!```",
-            "ONLY_AUDIO":"```केवल ऑडियो फ़ाइलें समर्थित हैं।```",
+            "ONLY_AUDIO": "```केवल ऑडियो फ़ाइलें समर्थित हैं।```",
             "USAGE": "वाणी में दिए गए वाक्यों को पाठ में अनुवादित करता है।",
             "TEXT": "*अरे! मैंने ये आवाज़ में सुना!:*\n\n"
         },
