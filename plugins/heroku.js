@@ -1,4 +1,4 @@
-/* 
+/*
 Heroku plugin for WhatsAsena - W4RR10R
 Licensed under the  GPL-3.0 License;
 you may not use this file except in compliance with the License.
@@ -27,19 +27,19 @@ let baseURI = '/apps/' + Config.HEROKU.APP_NAME;
 Asena.addCommand({pattern: 'degis ?(.*)', fromMe: true, desc: Lang.DEGİS_DESC}, (async (message, match) => {
 
     if (match[1] == '') {
-        return await message.client.sendMessage(message.jid, Lang.DEGİS_NONE, MessageType.text); 
+        return await message.client.sendMessage(message.jid, Lang.DEGİS_NONE, MessageType.text);
     }
     else if (!message.reply_message) {
-        return await message.client.sendMessage(message.jid, Langr.NEED_REPLY, MessageType.text); 
+        return await message.client.sendMessage(message.jid, Langr.NEED_REPLY, MessageType.text);
     }
     else if (match[1] == 'ban' && message.reply_message) {
         await message.client.sendMessage(message.jid, Lang.SUCC, MessageType.text);
         await new Promise(r => setTimeout(r, 1200));
         await message.client.sendMessage(message.jid, Lang.SUCC_AF, MessageType.text);
-        await heroku.patch(baseURI + '/config-vars', { 
-            body: { 
+        await heroku.patch(baseURI + '/config-vars', {
+            body: {
                 ['BAN_MESSAGE']: message.reply_message.text
-            } 
+            }
         });
     }
     else if (match[1] == 'welcome' && message.reply_message) {
@@ -56,100 +56,100 @@ Asena.addCommand({pattern: 'degis ?(.*)', fromMe: true, desc: Lang.DEGİS_DESC},
         await message.client.sendMessage(message.jid, Lang.SUCC, MessageType.text);
         await new Promise(r => setTimeout(r, 1200));
         await message.client.sendMessage(message.jid, Lang.SUCC_AF, MessageType.text);
-        await heroku.patch(baseURI + '/config-vars', { 
-            body: { 
+        await heroku.patch(baseURI + '/config-vars', {
+            body: {
                 ['MUTE_MESSAGE']: message.reply_message.text
-            } 
+            }
         });
     }
     else if (match[1] == 'unmute' && message.reply_message) {
         await message.client.sendMessage(message.jid, Lang.SUCC, MessageType.text);
         await new Promise(r => setTimeout(r, 1200));
         await message.client.sendMessage(message.jid, Lang.SUCC_AF, MessageType.text);
-        await heroku.patch(baseURI + '/config-vars', { 
-            body: { 
+        await heroku.patch(baseURI + '/config-vars', {
+            body: {
                 ['UNMUTE_MESSAGE']: message.reply_message.text
-            } 
+            }
         });
     }
     else if (match[1] == 'add' && message.reply_message) {
         await message.client.sendMessage(message.jid, Lang.SUCC, MessageType.text);
         await new Promise(r => setTimeout(r, 1200));
         await message.client.sendMessage(message.jid, Lang.SUCC_AF, MessageType.text);
-        await heroku.patch(baseURI + '/config-vars', { 
-            body: { 
+        await heroku.patch(baseURI + '/config-vars', {
+            body: {
                 ['ADD_MESSAGE']: message.reply_message.text
-            } 
+            }
         });
     }
     else if (match[1] == 'kickme' && message.reply_message) {
         await message.client.sendMessage(message.jid, Lang.SUCC, MessageType.text);
         await new Promise(r => setTimeout(r, 1200));
         await message.client.sendMessage(message.jid, Lang.SUCC_AF, MessageType.text);
-        await heroku.patch(baseURI + '/config-vars', { 
-            body: { 
+        await heroku.patch(baseURI + '/config-vars', {
+            body: {
                 ['KICKME_MESSAGE']: message.reply_message.text
-            } 
+            }
         });
     }
     else if (match[1] == 'afk' && message.reply_message) {
         await message.client.sendMessage(message.jid, Lang.SUCC, MessageType.text);
         await new Promise(r => setTimeout(r, 1200));
         await message.client.sendMessage(message.jid, Lang.SUCC_AF, MessageType.text);
-        await heroku.patch(baseURI + '/config-vars', { 
-            body: { 
+        await heroku.patch(baseURI + '/config-vars', {
+            body: {
                 ['AFK_MESSAGE']: message.reply_message.text
-            } 
+            }
         });
     }
     else if (match[1] == 'alive' && message.reply_message) {
         await message.client.sendMessage(message.jid, Lang.SUCC, MessageType.text);
         await new Promise(r => setTimeout(r, 1200));
         await message.client.sendMessage(message.jid, Lang.SUCC_AF, MessageType.text);
-        await heroku.patch(baseURI + '/config-vars', { 
-            body: { 
+        await heroku.patch(baseURI + '/config-vars', {
+            body: {
                 ['ALIVE_MESSAGE']: message.reply_message.text
-            } 
+            }
         });
     }
     else if (match[1] == 'demote' && message.reply_message) {
         await message.client.sendMessage(message.jid, Lang.SUCC, MessageType.text);
         await new Promise(r => setTimeout(r, 1200));
         await message.client.sendMessage(message.jid, Lang.SUCC_AF, MessageType.text);
-        await heroku.patch(baseURI + '/config-vars', { 
-            body: { 
+        await heroku.patch(baseURI + '/config-vars', {
+            body: {
                 ['DEMOTE_MESSAGE']: message.reply_message.text
-            } 
+            }
         });
     }
     else if (match[1] == 'promote' && message.reply_message) {
         await message.client.sendMessage(message.jid, Lang.SUCC, MessageType.text);
         await new Promise(r => setTimeout(r, 1200));
         await message.client.sendMessage(message.jid, Lang.SUCC_AF, MessageType.text);
-        await heroku.patch(baseURI + '/config-vars', { 
-            body: { 
+        await heroku.patch(baseURI + '/config-vars', {
+            body: {
                 ['PROMOTE_MESSAGE']: message.reply_message.text
-            } 
+            }
         });
     }
     else if (match[1] == 'block' && message.reply_message) {
         await message.client.sendMessage(message.jid, Lang.SUCC, MessageType.text);
         await new Promise(r => setTimeout(r, 1200));
         await message.client.sendMessage(message.jid, Lang.SUCC_AF, MessageType.text);
-        await heroku.patch(baseURI + '/config-vars', { 
-            body: { 
+        await heroku.patch(baseURI + '/config-vars', {
+            body: {
                 ['BLOCK_MESSAGE']: message.reply_message.text
-            } 
+            }
         });
     }
     else if (match[1] == 'unblock' && message.reply_message) {
         await message.client.sendMessage(message.jid, Lang.SUCC, MessageType.text);
         await new Promise(r => setTimeout(r, 1200));
         await message.client.sendMessage(message.jid, Lang.SUCC_AF, MessageType.text);
-        await heroku.patch(baseURI + '/config-vars', { 
-            body: { 
+        await heroku.patch(baseURI + '/config-vars', {
+            body: {
                 ['UNBLOCK_MESSAGE']: message.reply_message.text
-            } 
+            }
         });
     }
     else if (!match[1] == 'unblock' || !match[1] == 'welcome' || !match[1] == 'goodbye' || !match[1] == 'add' || !match[1] == 'block' || !match[1] == 'mute' || !match[1] == 'unmute' || !match[1] == 'afk' || !match[1] == 'alive' || !match[1] == 'demote' || !match[1] == 'promote' || !match[1] == 'ban' || !match[1] == 'kickme' && message.reply_message) {
@@ -199,20 +199,20 @@ if (Config.WORKTYPE == 'private') {
             await got(url, {headers: headers}).then(async (res) => {
                const resp = JSON.parse(res.body);
                total_quota = Math.floor(resp.account_quota);
-               quota_used = Math.floor(resp.quota_used);         
+               quota_used = Math.floor(resp.quota_used);
                percentage = Math.round((quota_used / total_quota) * 100);
                remaining = total_quota - quota_used;
                await message.client.sendMessage(
                     message.jid,
-                    Lang.DYNO_TOTAL + ": ```{}```\n\n".format(secondsToHms(total_quota))  + 
-                    Lang.DYNO_USED + ": ```{}```\n".format(secondsToHms(quota_used)) +  
+                    Lang.DYNO_TOTAL + ": ```{}```\n\n".format(secondsToHms(total_quota))  +
+                    Lang.DYNO_USED + ": ```{}```\n".format(secondsToHms(quota_used)) +
                     Lang.PERCENTAGE + ": ```{}```\n\n".format(percentage) +
                     Lang.DYNO_LEFT + ": ```{}```\n".format(secondsToHms(remaining)),
                     MessageType.text
                );
             }).catch(async (err) => {
-                await message.client.sendMessage(message.jid,err.message, MessageType.text);     
-            });        
+                await message.client.sendMessage(message.jid,err.message, MessageType.text);
+            });
         });
     }));
 }
@@ -232,20 +232,20 @@ else if (Config.WORKTYPE == 'public') {
             await got(url, {headers: headers}).then(async (res) => {
                const resp = JSON.parse(res.body);
                total_quota = Math.floor(resp.account_quota);
-               quota_used = Math.floor(resp.quota_used);         
+               quota_used = Math.floor(resp.quota_used);
                percentage = Math.round((quota_used / total_quota) * 100);
                remaining = total_quota - quota_used;
                await message.client.sendMessage(
                     message.jid,
-                    Lang.DYNO_TOTAL + ": ```{}```\n\n".format(secondsToHms(total_quota))  + 
-                    Lang.DYNO_USED + ": ```{}```\n".format(secondsToHms(quota_used)) +  
+                    Lang.DYNO_TOTAL + ": ```{}```\n\n".format(secondsToHms(total_quota))  +
+                    Lang.DYNO_USED + ": ```{}```\n".format(secondsToHms(quota_used)) +
                     Lang.PERCENTAGE + ": ```{}```\n\n".format(percentage) +
                     Lang.DYNO_LEFT + ": ```{}```\n".format(secondsToHms(remaining)),
                     MessageType.text
                );
             }).catch(async (err) => {
-                await message.client.sendMessage(message.jid,err.message, MessageType.text);     
-            });        
+                await message.client.sendMessage(message.jid,err.message, MessageType.text);
+            });
         });
     }));
 }
@@ -670,16 +670,14 @@ Asena.addCommand({pattern: 'delvar ?(.*)', fromMe: true, desc: Lang.DELVAR_DESC}
 
     if (match[1] === '') return await message.client.sendMessage(message.jid,Lang.KEY_VAL_MISSING, MessageType.text);
     await heroku.get(baseURI + '/config-vars').then(async (vars) => {
-        key = match[1].trim();
-        for (vr in vars) {
-            if (key == vr) {
-                await heroku.patch(baseURI + '/config-vars', {
-                    body: {
-                        [key]: null
-                    }
-                });
-                return await message.client.sendMessage(message.jid,Lang.DEL_SUCCESS.format(key), MessageType.text);
-            }
+        const key = match[1].trim();
+        if (vars[key] !== undefined) {
+            await heroku.patch(baseURI + '/config-vars', {
+                body: {
+                    [key]: null
+                }
+            });
+            return await message.client.sendMessage(message.jid,Lang.DEL_SUCCESS.format(key), MessageType.text);
         }
         await message.client.sendMessage(message.jid,Lang.NOT_FOUND, MessageType.text);
     }).catch(async (error) => {
@@ -692,8 +690,9 @@ Asena.addCommand({pattern: 'getvar ?(.*)', fromMe: true, desc: Lang.GETVAR_DESC}
 
     if (match[1] === '') return await message.client.sendMessage(message.jid,Lang.KEY_VAL_MISSING, MessageType.text);
     await heroku.get(baseURI + '/config-vars').then(async (vars) => {
-        for (vr in vars) {
-            if (match[1].trim() == vr) return await message.sendMessage("```{} - {}```".format(vr, vars[vr]));
+        const key = match[1].trim();
+        if (vars[key] !== undefined) {
+            return await message.sendMessage("```{} - {}```".format(key, vars[key]));
         }
         await message.client.sendMessage(message.jid,Lang.NOT_FOUND, MessageType.text);
     }).catch(async (error) => {
