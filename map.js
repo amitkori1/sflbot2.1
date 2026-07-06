@@ -253,20 +253,6 @@ if (typeof OpenLayers === "object") {
  */
 if (typeof google === "object" && typeof google.maps === "object") {
 
-    // Extending Google class based on a post by Bogart Salzberg of Portland Webworks,
-    // http://www.portlandwebworks.com/blog/extending-googlemapsmap-object
-    google.maps.ImageMapType = (function(_constructor){
-        var f = function() {
-            if (!arguments.length) {
-                return;
-            }
-            _constructor.apply(this, arguments);
-        }
-        f.prototype = _constructor.prototype;
-        return f;
-    })(google.maps.ImageMapType);
-
-
     google.maps.StamenMapType = function(name) {
         var provider = getProvider(name),
             subdomains = provider.subdomains;
@@ -292,7 +278,8 @@ if (typeof google === "object" && typeof google.maps === "object") {
 
     // FIXME: is there a better way to extend classes in Google land?
     // Possibly fixed, see above ^^^ | SC
-    google.maps.StamenMapType.prototype = new google.maps.ImageMapType;
+    google.maps.StamenMapType.prototype = Object.create(google.maps.ImageMapType.prototype);
+    google.maps.StamenMapType.prototype.constructor = google.maps.StamenMapType;
 }
 
 })(typeof exports === "undefined" ? this : exports);
