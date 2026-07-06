@@ -43,11 +43,11 @@ Asena.addCommand({ pattern: 'notes', fromMe: true, desc: Lang.NOTES_USAGE }, asy
     await message.sendMessage(infoMessage(Lang.SAVED))
 
     await message.sendMessage(notes.join('\n\n'))
-    _notes.filter(note => note.note.includes('IMG;;;')).forEach(async (note) => {
+    for (const note of _notes.filter(note => note.note.includes('IMG;;;'))) {
         const imageName = note.note.replace('IMG;;;', '')
         const image = await fs.readFile(path.resolve('media', imageName))
         await message.sendMessage(image, MessageType.image, { mimetype: Mimetype.png })
-    })
+    }
 
 
 })
